@@ -1,0 +1,11 @@
+18:48:02.976 [worker-C]      connecting to ensemble localhost:2181,localhost:2182,localhost:2183
+18:48:04.792 [worker-C]      session 0x20000efb67c0000 opened on server :2182 (timeout 6000 ms)
+18:48:04.817 [worker-C]      volunteered as /election/c_0000000003
+18:48:04.822 [worker-C]      *** I am the LEADER (c_0000000003 is the smallest of [c_0000000003])
+18:48:04.837 [worker-C]      starting work from step 1
+18:48:04.845 [worker-C]      step   1 saved | LEADER   | server :2182
+18:48:05.861 [worker-C]      step   2 saved | LEADER   | server :2182
+18:48:06.878 [worker-C]      step   3 saved | LEADER   | server :2182
+18:48:07.889 [worker-C]      step   4 saved | LEADER   | server :2182
+18:48:08.903 [worker-C]      step   5 saved | LEADER   | server :2182
+18:48:09.915 [worker-C]      step   6 saved | LEADER   | server :2182

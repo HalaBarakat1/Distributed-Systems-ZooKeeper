@@ -1,0 +1,74 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261202184719
+Username: ASUS\ASUS
+RunAs User: ASUS\ASUS
+Configuration Name: 
+Machine: ASUS (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File D:\Hala\DS\Distributed-Systems-ZooKeeper\service\test-services.ps1
+Process ID: 9212
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+>>> powershell -File service\install-services.ps1
+Installing ZooKeeper1 (D:\Hala\DS\Distributed-Systems-ZooKeeper\cluster\conf\zoo1.cfg)
+
+Installing ZooKeeper2 (D:\Hala\DS\Distributed-Systems-ZooKeeper\cluster\conf\zoo2.cfg)
+
+Installing ZooKeeper3 (D:\Hala\DS\Distributed-Systems-ZooKeeper\cluster\conf\zoo3.cfg)
+
+
+Name        Status StartType DisplayName
+----        ------ --------- -----------
+ZooKeeper1 Running Automatic Apache ZooKeeper node 1
+ZooKeeper2 Running Automatic Apache ZooKeeper node 2
+ZooKeeper3 Running Automatic Apache ZooKeeper node 3
+
+
+>>> Get-CimInstance Win32_Service -Filter "Name LIKE 'ZooKeeper%'"
+
+Name       State   StartMode ProcessId DisplayName            
+----       -----   --------- --------- -----------            
+ZooKeeper1 Running Auto          22476 Apache ZooKeeper node 1
+ZooKeeper2 Running Auto           5304 Apache ZooKeeper node 2
+ZooKeeper3 Running Auto           6660 Apache ZooKeeper node 3
+>>> java -cp zk-client.jar org.ds.zk.ClusterStatus
+server           mode        zxid          znodes  connections
+localhost:2181   follower    0x500000002   10      1
+localhost:2182   leader      0x500000002   10      1
+localhost:2183   follower    0x500000002   10      1
+
+/app/progress/worker-A = 71
+/app/progress/worker-B = 80
+>>> CRASH the process of service ZooKeeper2 (PID 5304)
+
+Name       State   StartMode ProcessId DisplayName            
+----       -----   --------- --------- -----------            
+ZooKeeper1 Running Auto          22476 Apache ZooKeeper node 1
+ZooKeeper2 Stopped Auto              0 Apache ZooKeeper node 2
+ZooKeeper3 Running Auto           6660 Apache ZooKeeper node 3
+>>> 12 seconds later (recovery action: restart after 5 s)
+
+Name       State   StartMode ProcessId DisplayName            
+----       -----   --------- --------- -----------            
+ZooKeeper1 Running Auto          22476 Apache ZooKeeper node 1
+ZooKeeper2 Running Auto          10064 Apache ZooKeeper node 2
+ZooKeeper3 Running Auto           6660 Apache ZooKeeper node 3
+>>> java -cp zk-client.jar org.ds.zk.ClusterStatus
+server           mode        zxid          znodes  connections
+localhost:2181   follower    0x500000004   10      1
+localhost:2182   follower    0x500000004   10      1
+localhost:2183   leader      0x600000000   10      1
+
+/app/progress/worker-A = 71
+/app/progress/worker-B = 80
+**********************
+Windows PowerShell transcript end
+End time: 20261202184752
+**********************

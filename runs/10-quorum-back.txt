@@ -1,0 +1,10 @@
+18:46:30.765 >>> java -cp zk-client.jar org.ds.zk.ClusterStatus
+server           mode        zxid          znodes  connections
+localhost:2181   follower    0x400000011   12      2
+localhost:2182   leader      0x400000011   12      2
+localhost:2183   DOWN        -             -       -
+
+/election/c_0000000001  worker-B  <- leader
+/election/c_0000000002  worker-A  
+/app/progress/worker-A = 63
+/app/progress/worker-B = 72

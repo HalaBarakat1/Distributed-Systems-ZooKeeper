@@ -1,0 +1,91 @@
+18:44:57.152 [worker-A]      connecting to ensemble localhost:2181,localhost:2182,localhost:2183
+18:44:57.461 [worker-A]      session 0x30000ed08560000 opened on server :2183 (timeout 6000 ms)
+18:44:57.483 [worker-A]      volunteered as /election/c_0000000000
+18:44:57.488 [worker-A]      *** I am the LEADER (c_0000000000 is the smallest of [c_0000000000])
+18:44:57.502 [worker-A]      starting work from step 1
+18:44:57.509 [worker-A]      step   1 saved | LEADER   | server :2183
+18:44:58.527 [worker-A]      step   2 saved | LEADER   | server :2183
+18:44:59.548 [worker-A]      step   3 saved | LEADER   | server :2183
+18:45:00.557 [worker-A]      step   4 saved | LEADER   | server :2183
+18:45:01.567 [worker-A]      step   5 saved | LEADER   | server :2183
+18:45:02.578 [worker-A]      step   6 saved | LEADER   | server :2183
+18:45:03.585 [worker-A]      step   7 saved | LEADER   | server :2183
+18:45:04.591 [worker-A]      step   8 saved | LEADER   | server :2183
+18:45:05.610 [worker-A]      step   9 saved | LEADER   | server :2183
+18:45:06.615 [worker-A]      step  10 saved | LEADER   | server :2183
+18:45:06.847 [worker-A] WARN DISCONNECTED: lost the server, the client library is trying the other servers...
+18:45:07.641 [worker-A]      RECONNECTED to server :2181 after 793 ms, same session 0x30000ed08560000
+18:45:07.648 [worker-A]      step  11 saved | LEADER   | server :2181
+18:45:08.664 [worker-A]      step  12 saved | LEADER   | server :2181
+18:45:09.671 [worker-A]      step  13 saved | LEADER   | server :2181
+18:45:10.687 [worker-A]      step  14 saved | LEADER   | server :2181
+18:45:11.706 [worker-A]      step  15 saved | LEADER   | server :2181
+18:45:12.724 [worker-A]      step  16 saved | LEADER   | server :2181
+18:45:13.733 [worker-A]      step  17 saved | LEADER   | server :2181
+18:45:14.747 [worker-A]      step  18 saved | LEADER   | server :2181
+18:45:15.758 [worker-A]      step  19 saved | LEADER   | server :2181
+18:45:16.773 [worker-A]      step  20 saved | LEADER   | server :2181
+18:45:17.785 [worker-A]      step  21 saved | LEADER   | server :2181
+18:45:18.801 [worker-A]      step  22 saved | LEADER   | server :2181
+18:45:19.815 [worker-A]      step  23 saved | LEADER   | server :2181
+18:45:20.831 [worker-A]      step  24 saved | LEADER   | server :2181
+18:45:21.857 [worker-A]      step  25 saved | LEADER   | server :2181
+18:45:22.871 [worker-A]      step  26 saved | LEADER   | server :2181
+18:45:23.878 [worker-A]      step  27 saved | LEADER   | server :2181
+18:45:24.891 [worker-A]      step  28 saved | LEADER   | server :2181
+18:45:25.058 [worker-A] WARN DISCONNECTED: lost the server, the client library is trying the other servers...
+18:45:26.280 [worker-A]      RECONNECTED to server :2183 after 1222 ms, same session 0x30000ed08560000
+18:45:26.286 [worker-A]      step  29 saved | LEADER   | server :2183
+18:45:27.309 [worker-A]      step  30 saved | LEADER   | server :2183
+18:45:28.328 [worker-A]      step  31 saved | LEADER   | server :2183
+18:45:29.348 [worker-A]      step  32 saved | LEADER   | server :2183
+18:45:30.358 [worker-A]      step  33 saved | LEADER   | server :2183
+18:45:31.374 [worker-A]      step  34 saved | LEADER   | server :2183
+18:45:32.384 [worker-A]      step  35 saved | LEADER   | server :2183
+18:45:33.392 [worker-A]      step  36 saved | LEADER   | server :2183
+18:45:34.411 [worker-A]      step  37 saved | LEADER   | server :2183
+18:45:35.425 [worker-A]      step  38 saved | LEADER   | server :2183
+18:45:36.441 [worker-A]      step  39 saved | LEADER   | server :2183
+18:45:37.449 [worker-A]      step  40 saved | LEADER   | server :2183
+18:45:38.468 [worker-A]      step  41 saved | LEADER   | server :2183
+18:45:39.489 [worker-A]      step  42 saved | LEADER   | server :2183
+18:45:40.505 [worker-A]      step  43 saved | LEADER   | server :2183
+18:45:41.514 [worker-A]      step  44 saved | LEADER   | server :2183
+18:45:42.526 [worker-A]      step  45 saved | LEADER   | server :2183
+18:45:43.488 >>> CRASH worker-A (the leader of the workers)
+18:45:54.562 >>> restarting worker-A
+18:45:54.662 [worker-A]      connecting to ensemble localhost:2181,localhost:2182,localhost:2183
+18:45:54.943 [worker-A]      session 0x10000ed922f0001 opened on server :2181 (timeout 6000 ms)
+18:45:54.969 [worker-A]      volunteered as /election/c_0000000002
+18:45:54.975 [worker-A]      I am a FOLLOWER, watching my predecessor c_0000000001 (candidates [c_0000000001, c_0000000002])
+18:45:54.991 [worker-A]      starting work from step 46
+18:45:54.996 [worker-A]      step  46 saved | follower | server :2181
+18:45:56.016 [worker-A]      step  47 saved | follower | server :2181
+18:45:57.036 [worker-A]      step  48 saved | follower | server :2181
+18:45:58.055 [worker-A]      step  49 saved | follower | server :2181
+18:45:59.077 [worker-A]      step  50 saved | follower | server :2181
+18:46:00.089 [worker-A]      step  51 saved | follower | server :2181
+18:46:01.109 [worker-A]      step  52 saved | follower | server :2181
+18:46:02.126 [worker-A]      step  53 saved | follower | server :2181
+18:46:02.833 [worker-A] WARN DISCONNECTED: lost the server, the client library is trying the other servers...
+18:46:03.625 [worker-A] WARN 'save step 54' failed with ConnectionLoss, waiting to reconnect then retrying
+18:46:21.309 [worker-A]      RECONNECTED to server :2182 after 18475 ms, same session 0x10000ed922f0001
+18:46:21.317 [worker-A]      step  54 saved | follower | server :2182
+18:46:22.326 [worker-A]      step  55 saved | follower | server :2182
+18:46:23.342 [worker-A]      step  56 saved | follower | server :2182
+18:46:24.355 [worker-A]      step  57 saved | follower | server :2182
+18:46:25.377 [worker-A]      step  58 saved | follower | server :2182
+18:46:26.388 [worker-A]      step  59 saved | follower | server :2182
+18:46:27.403 [worker-A]      step  60 saved | follower | server :2182
+18:46:28.422 [worker-A]      step  61 saved | follower | server :2182
+18:46:29.438 [worker-A]      step  62 saved | follower | server :2182
+18:46:30.444 [worker-A]      step  63 saved | follower | server :2182
+18:46:31.451 [worker-A]      step  64 saved | follower | server :2182
+18:46:32.462 [worker-A]      step  65 saved | follower | server :2182
+18:46:33.481 [worker-A]      step  66 saved | follower | server :2182
+18:46:34.491 [worker-A]      step  67 saved | follower | server :2182
+18:46:35.508 [worker-A]      step  68 saved | follower | server :2182
+18:46:36.522 [worker-A]      step  69 saved | follower | server :2182
+18:46:37.538 [worker-A]      step  70 saved | follower | server :2182
+18:46:38.557 [worker-A]      step  71 saved | follower | server :2182
+18:46:38.859 >>> end of scenario: stopping workers and nodes

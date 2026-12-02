@@ -1,0 +1,647 @@
+2026-12-02 18:44:48,942 [myid:] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@177] - Reading configuration from: D:\Hala\DS\Distributed-Systems-ZooKeeper\cluster\conf\zoo3.cfg
+2026-12-02 18:44:48,958 [myid:] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@440] - clientPortAddress is 0.0.0.0:2183
+2026-12-02 18:44:48,958 [myid:] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@444] - secureClientPort is not set
+2026-12-02 18:44:48,958 [myid:] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@460] - observerMasterPort is not set
+2026-12-02 18:44:48,958 [myid:] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@477] - metricsProvider.className is org.apache.zookeeper.metrics.impl.DefaultMetricsProvider
+2026-12-02 18:44:48,974 [myid:3] - INFO  [main:o.a.z.s.DatadirCleanupManager@78] - autopurge.snapRetainCount set to 3
+2026-12-02 18:44:48,974 [myid:3] - INFO  [main:o.a.z.s.DatadirCleanupManager@79] - autopurge.purgeInterval set to 24
+2026-12-02 18:44:48,982 [myid:] - INFO  [PurgeTask:o.a.z.s.DatadirCleanupManager$PurgeTask@139] - Purge task started.
+2026-12-02 18:44:48,982 [myid:3] - INFO  [main:o.a.z.j.ManagedUtil@46] - Log4j 1.2 jmx support not found; jmx disabled.
+2026-12-02 18:44:48,983 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeerMain@152] - Starting quorum peer, myid=3
+2026-12-02 18:44:48,984 [myid:] - INFO  [PurgeTask:o.a.z.s.p.FileTxnSnapLog@125] - zookeeper.snapshot.trust.empty : false
+2026-12-02 18:44:48,989 [myid:] - INFO  [PurgeTask:o.a.z.s.DatadirCleanupManager$PurgeTask@145] - Purge task completed.
+2026-12-02 18:44:48,994 [myid:3] - INFO  [main:o.a.z.s.ServerMetrics@64] - ServerMetrics initialized with provider org.apache.zookeeper.metrics.impl.DefaultMetricsProvider@1df82230
+2026-12-02 18:44:49,009 [myid:3] - INFO  [main:o.a.z.s.a.DigestAuthenticationProvider@51] - ACL digest algorithm is: SHA1
+2026-12-02 18:44:49,009 [myid:3] - INFO  [main:o.a.z.s.a.DigestAuthenticationProvider@65] - zookeeper.DigestAuthenticationProvider.enabled = true
+2026-12-02 18:44:49,013 [myid:3] - INFO  [main:o.a.z.s.ServerCnxnFactory@172] - Using org.apache.zookeeper.server.NIOServerCnxnFactory as server connection factory
+2026-12-02 18:44:49,014 [myid:3] - WARN  [main:o.a.z.s.ServerCnxnFactory@337] - maxCnxns is not configured, using default value 0.
+2026-12-02 18:44:49,015 [myid:3] - INFO  [main:o.a.z.s.NIOServerCnxnFactory@652] - Configuring NIO connection handler with 10s sessionless connection timeout, 2 selector thread(s), 24 worker threads, and 64 kB direct buffers.
+2026-12-02 18:44:49,129 [myid:3] - INFO  [main:o.a.z.s.NIOServerCnxnFactory@660] - binding to port 0.0.0.0/0.0.0.0:2183
+2026-12-02 18:44:49,145 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@801] - zookeeper.quorumCnxnTimeoutMs=-1
+2026-12-02 18:44:49,151 [myid:3] - INFO  [main:o.a.z.c.X509Util@84] - Setting -D jdk.tls.rejectClientInitiatedRenegotiation=true to disable client-initiated TLS renegotiation
+2026-12-02 18:44:49,152 [myid:3] - INFO  [main:o.a.z.s.p.FileTxnSnapLog@125] - zookeeper.snapshot.trust.empty : false
+2026-12-02 18:44:49,152 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@1786] - Local sessions disabled
+2026-12-02 18:44:49,152 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@1797] - Local session upgrading disabled
+2026-12-02 18:44:49,152 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@1764] - tickTime set to 2000
+2026-12-02 18:44:49,152 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@1808] - minSessionTimeout set to 4000
+2026-12-02 18:44:49,153 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@1819] - maxSessionTimeout set to 40000
+2026-12-02 18:44:49,153 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@1844] - initLimit set to 10
+2026-12-02 18:44:49,153 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@2031] - syncLimit set to 5
+2026-12-02 18:44:49,153 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@2046] - connectToLearnerMasterLimit set to 0
+2026-12-02 18:44:49,169 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] - 
+2026-12-02 18:44:49,169 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] -   ______                  _                                          
+2026-12-02 18:44:49,169 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] -  |___  /                 | |                                         
+2026-12-02 18:44:49,169 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] -     / /    ___     ___   | | __   ___    ___   _ __     ___   _ __   
+2026-12-02 18:44:49,170 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] -    / /    / _ \   / _ \  | |/ /  / _ \  / _ \ | '_ \   / _ \ | '__|
+2026-12-02 18:44:49,170 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] -   / /__  | (_) | | (_) | |   <  |  __/ |  __/ | |_) | |  __/ | |    
+2026-12-02 18:44:49,170 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] -  /_____|  \___/   \___/  |_|\_\  \___|  \___| | .__/   \___| |_|
+2026-12-02 18:44:49,170 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] -                                               | |                     
+2026-12-02 18:44:49,170 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] -                                               |_|                     
+2026-12-02 18:44:49,170 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] - 
+2026-12-02 18:44:49,483 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:zookeeper.version=3.9.7-0cc8919035e246f6a6e3ebb4ef1df15c4243bce7, built on 2026-10-22 14:12 UTC
+2026-12-02 18:44:49,483 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:host.name=10.2.0.2
+2026-12-02 18:44:49,483 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:java.version=21.0.12.1
+2026-12-02 18:44:49,483 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:java.vendor=Eclipse Adoptium
+2026-12-02 18:44:49,484 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:java.home=C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot
+2026-12-02 18:44:49,484 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:java.class.path=D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\audience-annotations-0.12.0.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\commons-cli-1.5.0.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\commons-io-2.17.0.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jackson-annotations-2.22.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jackson-core-2.22.3.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jackson-databind-2.22.3.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\javax.servlet-api-3.1.0.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jetty-http-9.4.58.v20250814.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jetty-io-9.4.58.v20250814.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jetty-security-9.4.58.v20250814.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jetty-server-9.4.58.v20250814.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jetty-servlet-9.4.58.v20250814.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jetty-util-9.4.58.v20250814.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jetty-util-ajax-9.4.58.v20250814.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jline-3.30.14-jdk8.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\logback-classic-1.3.15.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\logback-core-1.3.15.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\metrics-core-4.1.12.1.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-buffer-4.1.138.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-codec-4.1.138.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-common-4.1.138.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-handler-4.1.138.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-resolver-4.1.138.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-tcnative-boringssl-static-2.0.84.Final-linux-aarch_64.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-tcnative-boringssl-static-2.0.84.Final-linux-x86_64.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-tcnative-boringssl-static-2.0.84.Final-osx-aarch_64.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-tcnative-boringssl-static-2.0.84.Final-osx-x86_64.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-tcnative-boringssl-static-2.0.84.Final-windows-x86_64.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-tcnative-boringssl-static-2.0.84.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-tcnative-classes-2.0.84.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-transport-4.1.138.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-transport-classes-epoll-4.1.138.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-transport-native-epoll-4.1.138.Final-linux-x86_64.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-transport-native-unix-common-4.1.138.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\simpleclient-0.9.0.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\simpleclient_common-0.9.0.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\simpleclient_hotspot-0.9.0.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\simpleclient_servlet-0.9.0.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\slf4j-api-2.0.13.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\snappy-java-1.1.10.5.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\zookeeper-3.9.7.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\zookeeper-jute-3.9.7.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\zookeeper-prometheus-metrics-3.9.7.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\conf
+2026-12-02 18:44:49,484 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:java.library.path=C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\jaafe\bin;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\local\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Users\jaafe\bin;C:\Program Files (x86)\VMware\VMware Workstation\bin;C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\bin;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Python315\Scripts;C:\Python315;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\Docker\Docker\resources\bin;C:\ProgramData\chocolatey\bin;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs;C:\Program Files\dotnet;C:\Program Files\Git\cmd;C:\Program Files\WSL;C:\Program Files (x86)\Microsoft SQL Server\160\DTS\Binn;C:\Program Files\Azure Data Studio\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn;C:\Program Files (x86)\Microsoft SQL Server\150\Tools\Binn;C:\Program Files\Microsoft SQL Server\150\Tools\Binn;C:\Program Files\Microsoft SQL Server\150\DTS\Binn;C:\Users\jaafe\AppData\Local\Microsoft\WindowsApps;C:\Users\jaafe\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\jaafe\AppData\Local\Python\bin;C:\Users\jaafe\AppData\Local\Programs\Ollama;C:\Program Files\JetBrains\IntelliJ IDEA 2026.2.3\bin;C:\Users\jaafe\AppData\Roaming\npm;C:\Users\jaafe\AppData\Roaming\Python\Python315\Scripts;C:\Users\jaafe\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Program Files\nodejs;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin\vendor_perl;C:\Program Files\Git\usr\bin\core_perl;.
+2026-12-02 18:44:49,484 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:java.io.tmpdir=C:\Users\jaafe\AppData\Local\Temp\
+2026-12-02 18:44:49,484 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:java.compiler=<NA>
+2026-12-02 18:44:49,484 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:os.name=Windows 11
+2026-12-02 18:44:49,484 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:os.arch=amd64
+2026-12-02 18:44:49,484 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:os.version=10.0
+2026-12-02 18:44:49,484 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:user.name=ASUS
+2026-12-02 18:44:49,485 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:user.home=C:\Users\jaafe
+2026-12-02 18:44:49,485 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:user.dir=D:\Hala\DS\Distributed-Systems-ZooKeeper
+2026-12-02 18:44:49,485 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:os.memory.free=235MB
+2026-12-02 18:44:49,485 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:os.memory.max=4060MB
+2026-12-02 18:44:49,485 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:os.memory.total=254MB
+2026-12-02 18:44:49,485 [myid:3] - INFO  [main:o.a.z.s.ZooKeeperServer@151] - zookeeper.enableEagerACLCheck = false
+2026-12-02 18:44:49,485 [myid:3] - INFO  [main:o.a.z.s.ZooKeeperServer@164] - zookeeper.digest.enabled = true
+2026-12-02 18:44:49,485 [myid:3] - INFO  [main:o.a.z.s.ZooKeeperServer@168] - zookeeper.closeSessionTxn.enabled = true
+2026-12-02 18:44:49,485 [myid:3] - INFO  [main:o.a.z.s.ZooKeeperServer@2292] - zookeeper.serializeLastProcessedZxid.enabled = true
+2026-12-02 18:44:49,486 [myid:3] - INFO  [main:o.a.z.s.ZooKeeperServer@1606] - zookeeper.flushDelay = 0 ms
+2026-12-02 18:44:49,486 [myid:3] - INFO  [main:o.a.z.s.ZooKeeperServer@1615] - zookeeper.maxWriteQueuePollTime = 0 ms
+2026-12-02 18:44:49,486 [myid:3] - INFO  [main:o.a.z.s.ZooKeeperServer@1624] - zookeeper.maxBatchSize=1000
+2026-12-02 18:44:49,486 [myid:3] - INFO  [main:o.a.z.s.ZooKeeperServer@289] - zookeeper.intBufferStartingSizeBytes = 1024
+2026-12-02 18:44:49,491 [myid:3] - INFO  [main:o.a.z.s.w.WatchManagerFactory@42] - Using org.apache.zookeeper.server.watch.WatchManager as watch manager
+2026-12-02 18:44:49,491 [myid:3] - INFO  [main:o.a.z.s.w.WatchManagerFactory@42] - Using org.apache.zookeeper.server.watch.WatchManager as watch manager
+2026-12-02 18:44:49,491 [myid:3] - INFO  [main:o.a.z.s.ZKDatabase@137] - zookeeper.snapshotSizeFactor = 0.33
+2026-12-02 18:44:49,491 [myid:3] - INFO  [main:o.a.z.s.ZKDatabase@157] - zookeeper.commitLogCount=500
+2026-12-02 18:44:49,512 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@2110] - Using insecure (non-TLS) quorum communication
+2026-12-02 18:44:49,513 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@2116] - Port unification disabled
+2026-12-02 18:44:49,513 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@184] - multiAddress.enabled set to false
+2026-12-02 18:44:49,513 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@209] - multiAddress.reachabilityCheckEnabled set to true
+2026-12-02 18:44:49,513 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@196] - multiAddress.reachabilityCheckTimeoutMs set to 1000
+2026-12-02 18:44:49,513 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@2578] - QuorumPeer communication is not secured! (SASL auth disabled)
+2026-12-02 18:44:49,513 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@2603] - quorum.cnxn.threads.size set to 20
+2026-12-02 18:44:49,520 [myid:3] - INFO  [main:o.a.z.s.p.SnapStream@61] - zookeeper.snapshot.compression.method = CHECKED
+2026-12-02 18:44:49,520 [myid:3] - INFO  [main:o.a.z.s.p.FileTxnSnapLog@481] - Snapshotting: 0x0 to D:\Hala\DS\Distributed-Systems-ZooKeeper\cluster\data\zk3\version-2\snapshot.0
+2026-12-02 18:44:49,525 [myid:3] - INFO  [main:o.a.z.s.ZKDatabase@294] - Snapshot loaded in 12 ms, highest zxid is 0x0, digest is 1371985504
+2026-12-02 18:44:49,525 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@1161] - currentEpoch not found! Creating with a reasonable default of 0. This should only happen when you are upgrading your installation
+2026-12-02 18:44:49,530 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@1189] - acceptedEpoch not found! Creating with a reasonable default of 0. This should only happen when you are upgrading your installation
+2026-12-02 18:44:49,535 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@2620] - Using 10000ms as the quorum cnxn socket timeout
+2026-12-02 18:44:49,541 [myid:3] - INFO  [main:o.a.z.s.q.QuorumCnxManager$Listener@921] - Election port bind maximum retries is 3
+2026-12-02 18:44:49,543 [myid:3] - INFO  [main:o.a.z.s.q.FastLeaderElection@90] - zookeeper.fastleader.minNotificationInterval = 200 ms
+2026-12-02 18:44:49,544 [myid:3] - INFO  [main:o.a.z.s.q.FastLeaderElection@92] - zookeeper.fastleader.maxNotificationInterval = 60000 ms
+2026-12-02 18:44:49,553 [myid:3] - INFO  [main:o.a.z.a.ZKAuditProvider@42] - ZooKeeper audit is disabled.
+2026-12-02 18:44:49,556 [myid:] - INFO  [ListenerHandler-localhost/127.0.0.1:3890:o.a.z.s.q.QuorumCnxManager$Listener$ListenerHandler@1068] - 3 is accepting connections now, my election bind port: localhost/127.0.0.1:3890
+2026-12-02 18:44:49,709 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@1470] - LOOKING
+2026-12-02 18:44:49,710 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.FastLeaderElection@947] - New election. My id = 3, proposed zxid=0x0
+2026-12-02 18:44:49,715 [myid:] - INFO  [ListenerHandler-localhost/127.0.0.1:3890:o.a.z.s.q.QuorumCnxManager$Listener$ListenerHandler@1073] - Received connection request from /127.0.0.1:55772
+2026-12-02 18:44:49,717 [myid:] - INFO  [ListenerHandler-localhost/127.0.0.1:3890:o.a.z.s.q.QuorumCnxManager$Listener$ListenerHandler@1073] - Received connection request from /127.0.0.1:55774
+2026-12-02 18:44:49,718 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:LOOKING; n.sid:3, n.state:LOOKING, n.leader:3, n.round:0x1, n.peerEpoch:0x0, n.zxid:0x0, message format version:0x2, n.config version:0x0
+2026-12-02 18:44:49,725 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:LOOKING; n.sid:2, n.state:LOOKING, n.leader:2, n.round:0x1, n.peerEpoch:0x0, n.zxid:0x0, message format version:0x2, n.config version:0x0
+2026-12-02 18:44:49,726 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:LOOKING; n.sid:1, n.state:LOOKING, n.leader:1, n.round:0x1, n.peerEpoch:0x0, n.zxid:0x0, message format version:0x2, n.config version:0x0
+2026-12-02 18:44:49,727 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:LOOKING; n.sid:1, n.state:LOOKING, n.leader:2, n.round:0x1, n.peerEpoch:0x0, n.zxid:0x0, message format version:0x2, n.config version:0x0
+2026-12-02 18:44:49,729 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:LOOKING; n.sid:1, n.state:LOOKING, n.leader:3, n.round:0x1, n.peerEpoch:0x0, n.zxid:0x0, message format version:0x2, n.config version:0x0
+2026-12-02 18:44:49,731 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:LOOKING; n.sid:2, n.state:LOOKING, n.leader:3, n.round:0x1, n.peerEpoch:0x0, n.zxid:0x0, message format version:0x2, n.config version:0x0
+2026-12-02 18:44:49,933 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@906] - Peer state changed: leading
+2026-12-02 18:44:49,934 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@1565] - LEADING
+2026-12-02 18:44:49,941 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.LearnerMaster@47] - zookeeper.leader.maxConcurrentSnapSyncs = 10
+2026-12-02 18:44:49,941 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.LearnerMaster@50] - zookeeper.leader.maxConcurrentDiffSyncs = 100
+2026-12-02 18:44:49,942 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Leader@86] - TCP NoDelay set to: true
+2026-12-02 18:44:49,942 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Leader@153] - zookeeper.leader.ackLoggingFrequency = 1000
+2026-12-02 18:44:49,943 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Leader@1416] - zookeeper.leader.maxTimeToWaitForEpoch = -1ms
+2026-12-02 18:44:49,950 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.BlueThrottle@141] - Weighed connection throttling is disabled
+2026-12-02 18:44:49,952 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.AuthenticationHelper@66] - zookeeper.enforce.auth.enabled = false
+2026-12-02 18:44:49,952 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.AuthenticationHelper@67] - zookeeper.enforce.auth.schemes = []
+2026-12-02 18:44:49,955 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@1416] - minSessionTimeout set to 4000 ms
+2026-12-02 18:44:49,955 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@1425] - maxSessionTimeout set to 40000 ms
+2026-12-02 18:44:49,957 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ResponseCache@50] - getData response cache size is initialized with value 400.
+2026-12-02 18:44:49,958 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ResponseCache@50] - getChildren response cache size is initialized with value 400.
+2026-12-02 18:44:49,960 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.u.RequestPathMetricsCollector@109] - zookeeper.pathStats.slotCapacity = 60
+2026-12-02 18:44:49,961 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.u.RequestPathMetricsCollector@110] - zookeeper.pathStats.slotDuration = 15
+2026-12-02 18:44:49,961 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.u.RequestPathMetricsCollector@111] - zookeeper.pathStats.maxDepth = 6
+2026-12-02 18:44:49,962 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.u.RequestPathMetricsCollector@112] - zookeeper.pathStats.initialDelay = 5
+2026-12-02 18:44:49,962 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.u.RequestPathMetricsCollector@113] - zookeeper.pathStats.delay = 5
+2026-12-02 18:44:49,962 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.u.RequestPathMetricsCollector@114] - zookeeper.pathStats.enabled = false
+2026-12-02 18:44:49,967 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@1667] - The max bytes for all large requests are set to 104857600
+2026-12-02 18:44:49,967 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@1681] - The large request threshold is set to -1
+2026-12-02 18:44:49,967 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@1636] - multiRead limits: maxOps=1000, maxResponseBytes=67108864
+2026-12-02 18:44:49,967 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@408] - Created server with tickTime 2000 ms minSessionTimeout 4000 ms maxSessionTimeout 40000 ms clientPortListenBacklog -1 dataLogdir D:\Hala\DS\Distributed-Systems-ZooKeeper\cluster\data\zk3\version-2 snapdir D:\Hala\DS\Distributed-Systems-ZooKeeper\cluster\data\zk3\version-2
+2026-12-02 18:44:49,973 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Leader@637] - LEADING - LEADER ELECTION TOOK - 264 MS
+2026-12-02 18:44:49,977 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@920] - Peer state changed: leading - discovery
+2026-12-02 18:44:49,979 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.p.FileTxnSnapLog@481] - Snapshotting: 0x0 to D:\Hala\DS\Distributed-Systems-ZooKeeper\cluster\data\zk3\version-2\snapshot.0
+2026-12-02 18:44:49,980 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@609] - Snapshot taken in 2 ms
+2026-12-02 18:44:49,988 [myid:] - INFO  [LearnerCnxAcceptorHandler-localhost/127.0.0.1:2890:o.a.z.s.q.LearnerHandler@76] - zookeeper.leader.closeSocketAsync = false
+2026-12-02 18:44:49,991 [myid:] - INFO  [LearnerHandler-/127.0.0.1:55778:o.a.z.s.q.LearnerHandler@511] - Follower sid: 2 : info : localhost:2889:3889:participant
+2026-12-02 18:44:49,991 [myid:] - INFO  [LearnerHandler-/127.0.0.1:55779:o.a.z.s.q.LearnerHandler@511] - Follower sid: 1 : info : localhost:2888:3888:participant
+2026-12-02 18:44:49,998 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@1914] - Dynamic reconfig is disabled, we don't store the last seen config.
+2026-12-02 18:44:50,001 [myid:] - INFO  [LearnerHandler-/127.0.0.1:55779:o.a.z.s.ZKDatabase@358] - On disk txn sync enabled with snapshotSizeFactor 0.33
+2026-12-02 18:44:50,001 [myid:] - INFO  [LearnerHandler-/127.0.0.1:55779:o.a.z.s.q.LearnerHandler@806] - Synchronizing with Learner sid: 1 maxCommittedLog=0x0 minCommittedLog=0x0 lastProcessedZxid=0x0 peerLastZxid=0x0
+2026-12-02 18:44:50,001 [myid:] - INFO  [LearnerHandler-/127.0.0.1:55779:o.a.z.s.q.LearnerHandler@851] - Sending DIFF zxid=0x0 for peer sid: 1
+2026-12-02 18:44:50,002 [myid:] - INFO  [LearnerHandler-/127.0.0.1:55778:o.a.z.s.ZKDatabase@358] - On disk txn sync enabled with snapshotSizeFactor 0.33
+2026-12-02 18:44:50,003 [myid:] - INFO  [LearnerHandler-/127.0.0.1:55778:o.a.z.s.q.LearnerHandler@806] - Synchronizing with Learner sid: 2 maxCommittedLog=0x0 minCommittedLog=0x0 lastProcessedZxid=0x0 peerLastZxid=0x0
+2026-12-02 18:44:50,003 [myid:] - INFO  [LearnerHandler-/127.0.0.1:55778:o.a.z.s.q.LearnerHandler@851] - Sending DIFF zxid=0x0 for peer sid: 2
+2026-12-02 18:44:50,005 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@920] - Peer state changed: leading - synchronization
+2026-12-02 18:44:50,011 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Leader@1566] - Have quorum of supporters, sids: [[2, 3]]; starting up and setting last processed zxid: 0x100000000
+2026-12-02 18:44:50,011 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Leader@1588] - Dynamic reconfig feature is disabled, skip designatedLeader calculation and reconfig processing.
+2026-12-02 18:44:50,018 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.CommitProcessor@490] - Configuring CommitProcessor with readBatchSize -1 commitBatchSize 1
+2026-12-02 18:44:50,018 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.CommitProcessor@451] - Configuring CommitProcessor with 12 worker threads.
+2026-12-02 18:44:50,020 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.ProposalRequestProcessor@57] - zookeeper.forward_learner_requests_to_commit_processor_disabled = false
+2026-12-02 18:44:50,022 [myid:] - INFO  [ProcessThread(sid:3 cport:-1)::o.a.z.s.PrepRequestProcessor@140] - PrepRequestProcessor (sid:3) started, reconfigEnabled=false
+2026-12-02 18:44:50,023 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ContainerManager@83] - Using checkIntervalMs=60000 maxPerMinute=10000 maxNeverUsedIntervalMs=0
+2026-12-02 18:44:50,023 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.RequestThrottler@75] - zookeeper.request_throttler.shutdownTimeout = 10000 ms
+2026-12-02 18:44:50,035 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@920] - Peer state changed: leading - broadcast
+2026-12-02 18:44:55,708 [myid:] - INFO  [NIOWorkerThread-1:o.a.z.s.c.FourLetterCommands@223] - The list of known four letter word commands is : [{1936881266=srvr, 1937006964=stat, 2003003491=wchc, 1685417328=dump, 1668445044=crst, 1936880500=srst, 1701738089=envi, 1668247142=conf, -720899=telnet close, 1751217000=hash, 2003003507=wchs, 2003003504=wchp, 1684632179=dirs, 1668247155=cons, 1835955314=mntr, 1769173615=isro, 1920298859=ruok, 1735683435=gtmk, 1937010027=stmk}]
+2026-12-02 18:44:55,708 [myid:] - INFO  [NIOWorkerThread-1:o.a.z.s.c.FourLetterCommands@224] - The list of enabled four letter word commands is : [[stat, ruok, conf, mntr, srvr]]
+2026-12-02 18:44:55,708 [myid:] - INFO  [NIOWorkerThread-1:o.a.z.s.NIOServerCnxn@532] - Processing srvr command from /127.0.0.1:55782
+2026-12-02 18:44:56,884 [myid:] - INFO  [SyncThread:3:o.a.z.s.p.FileTxnLog@290] - Creating new log file: log.100000001
+2026-12-02 18:44:56,888 [myid:] - INFO  [CommitProcessor:3:o.a.z.s.q.LeaderSessionTracker@104] - Committing global session 0x10000ed084f0000
+2026-12-02 18:44:57,448 [myid:] - INFO  [CommitProcessor:3:o.a.z.s.q.LeaderSessionTracker@104] - Committing global session 0x30000ed08560000
+2026-12-02 18:44:59,414 [myid:] - INFO  [CommitProcessor:3:o.a.z.s.q.LeaderSessionTracker@104] - Committing global session 0x30000ed08560001
+2026-12-02 18:45:05,179 [myid:] - INFO  [NIOWorkerThread-24:o.a.z.s.NIOServerCnxn@532] - Processing srvr command from /127.0.0.1:55788
+2026-12-02 18:45:06,559 [myid:] - INFO  [CommitProcessor:3:o.a.z.s.q.LeaderSessionTracker@104] - Committing global session 0x30000ed08560002
+2026-12-02 18:45:06,577 [myid:] - INFO  [RequestThrottler:o.a.z.s.q.QuorumZooKeeperServer@156] - Submitting global closeSession request for session 0x30000ed08560002
+2026-12-02 18:45:17,001 [myid:] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@177] - Reading configuration from: D:\Hala\DS\Distributed-Systems-ZooKeeper\cluster\conf\zoo3.cfg
+2026-12-02 18:45:17,006 [myid:] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@440] - clientPortAddress is 0.0.0.0:2183
+2026-12-02 18:45:17,008 [myid:] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@444] - secureClientPort is not set
+2026-12-02 18:45:17,008 [myid:] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@460] - observerMasterPort is not set
+2026-12-02 18:45:17,008 [myid:] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@477] - metricsProvider.className is org.apache.zookeeper.metrics.impl.DefaultMetricsProvider
+2026-12-02 18:45:17,022 [myid:3] - INFO  [main:o.a.z.s.DatadirCleanupManager@78] - autopurge.snapRetainCount set to 3
+2026-12-02 18:45:17,022 [myid:3] - INFO  [main:o.a.z.s.DatadirCleanupManager@79] - autopurge.purgeInterval set to 24
+2026-12-02 18:45:17,023 [myid:] - INFO  [PurgeTask:o.a.z.s.DatadirCleanupManager$PurgeTask@139] - Purge task started.
+2026-12-02 18:45:17,024 [myid:3] - INFO  [main:o.a.z.j.ManagedUtil@46] - Log4j 1.2 jmx support not found; jmx disabled.
+2026-12-02 18:45:17,024 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeerMain@152] - Starting quorum peer, myid=3
+2026-12-02 18:45:17,026 [myid:] - INFO  [PurgeTask:o.a.z.s.p.FileTxnSnapLog@125] - zookeeper.snapshot.trust.empty : false
+2026-12-02 18:45:17,031 [myid:] - INFO  [PurgeTask:o.a.z.s.p.SnapStream@61] - zookeeper.snapshot.compression.method = CHECKED
+2026-12-02 18:45:17,034 [myid:3] - INFO  [main:o.a.z.s.ServerMetrics@64] - ServerMetrics initialized with provider org.apache.zookeeper.metrics.impl.DefaultMetricsProvider@1df82230
+2026-12-02 18:45:17,038 [myid:] - INFO  [PurgeTask:o.a.z.s.DatadirCleanupManager$PurgeTask@145] - Purge task completed.
+2026-12-02 18:45:17,049 [myid:3] - INFO  [main:o.a.z.s.a.DigestAuthenticationProvider@51] - ACL digest algorithm is: SHA1
+2026-12-02 18:45:17,050 [myid:3] - INFO  [main:o.a.z.s.a.DigestAuthenticationProvider@65] - zookeeper.DigestAuthenticationProvider.enabled = true
+2026-12-02 18:45:17,053 [myid:3] - INFO  [main:o.a.z.s.ServerCnxnFactory@172] - Using org.apache.zookeeper.server.NIOServerCnxnFactory as server connection factory
+2026-12-02 18:45:17,054 [myid:3] - WARN  [main:o.a.z.s.ServerCnxnFactory@337] - maxCnxns is not configured, using default value 0.
+2026-12-02 18:45:17,055 [myid:3] - INFO  [main:o.a.z.s.NIOServerCnxnFactory@652] - Configuring NIO connection handler with 10s sessionless connection timeout, 2 selector thread(s), 24 worker threads, and 64 kB direct buffers.
+2026-12-02 18:45:17,119 [myid:3] - INFO  [main:o.a.z.s.NIOServerCnxnFactory@660] - binding to port 0.0.0.0/0.0.0.0:2183
+2026-12-02 18:45:17,126 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@801] - zookeeper.quorumCnxnTimeoutMs=-1
+2026-12-02 18:45:17,130 [myid:3] - INFO  [main:o.a.z.c.X509Util@84] - Setting -D jdk.tls.rejectClientInitiatedRenegotiation=true to disable client-initiated TLS renegotiation
+2026-12-02 18:45:17,130 [myid:3] - INFO  [main:o.a.z.s.p.FileTxnSnapLog@125] - zookeeper.snapshot.trust.empty : false
+2026-12-02 18:45:17,131 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@1786] - Local sessions disabled
+2026-12-02 18:45:17,131 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@1797] - Local session upgrading disabled
+2026-12-02 18:45:17,131 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@1764] - tickTime set to 2000
+2026-12-02 18:45:17,131 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@1808] - minSessionTimeout set to 4000
+2026-12-02 18:45:17,131 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@1819] - maxSessionTimeout set to 40000
+2026-12-02 18:45:17,131 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@1844] - initLimit set to 10
+2026-12-02 18:45:17,131 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@2031] - syncLimit set to 5
+2026-12-02 18:45:17,131 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@2046] - connectToLearnerMasterLimit set to 0
+2026-12-02 18:45:17,140 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] - 
+2026-12-02 18:45:17,140 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] -   ______                  _                                          
+2026-12-02 18:45:17,140 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] -  |___  /                 | |                                         
+2026-12-02 18:45:17,140 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] -     / /    ___     ___   | | __   ___    ___   _ __     ___   _ __   
+2026-12-02 18:45:17,140 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] -    / /    / _ \   / _ \  | |/ /  / _ \  / _ \ | '_ \   / _ \ | '__|
+2026-12-02 18:45:17,140 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] -   / /__  | (_) | | (_) | |   <  |  __/ |  __/ | |_) | |  __/ | |    
+2026-12-02 18:45:17,140 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] -  /_____|  \___/   \___/  |_|\_\  \___|  \___| | .__/   \___| |_|
+2026-12-02 18:45:17,140 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] -                                               | |                     
+2026-12-02 18:45:17,141 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] -                                               |_|                     
+2026-12-02 18:45:17,141 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] - 
+2026-12-02 18:45:17,145 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:zookeeper.version=3.9.7-0cc8919035e246f6a6e3ebb4ef1df15c4243bce7, built on 2026-10-22 14:12 UTC
+2026-12-02 18:45:17,145 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:host.name=10.2.0.2
+2026-12-02 18:45:17,146 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:java.version=21.0.12.1
+2026-12-02 18:45:17,146 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:java.vendor=Eclipse Adoptium
+2026-12-02 18:45:17,146 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:java.home=C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot
+2026-12-02 18:45:17,146 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:java.class.path=D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\audience-annotations-0.12.0.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\commons-cli-1.5.0.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\commons-io-2.17.0.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jackson-annotations-2.22.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jackson-core-2.22.3.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jackson-databind-2.22.3.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\javax.servlet-api-3.1.0.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jetty-http-9.4.58.v20250814.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jetty-io-9.4.58.v20250814.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jetty-security-9.4.58.v20250814.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jetty-server-9.4.58.v20250814.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jetty-servlet-9.4.58.v20250814.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jetty-util-9.4.58.v20250814.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jetty-util-ajax-9.4.58.v20250814.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jline-3.30.14-jdk8.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\logback-classic-1.3.15.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\logback-core-1.3.15.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\metrics-core-4.1.12.1.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-buffer-4.1.138.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-codec-4.1.138.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-common-4.1.138.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-handler-4.1.138.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-resolver-4.1.138.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-tcnative-boringssl-static-2.0.84.Final-linux-aarch_64.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-tcnative-boringssl-static-2.0.84.Final-linux-x86_64.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-tcnative-boringssl-static-2.0.84.Final-osx-aarch_64.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-tcnative-boringssl-static-2.0.84.Final-osx-x86_64.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-tcnative-boringssl-static-2.0.84.Final-windows-x86_64.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-tcnative-boringssl-static-2.0.84.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-tcnative-classes-2.0.84.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-transport-4.1.138.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-transport-classes-epoll-4.1.138.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-transport-native-epoll-4.1.138.Final-linux-x86_64.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-transport-native-unix-common-4.1.138.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\simpleclient-0.9.0.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\simpleclient_common-0.9.0.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\simpleclient_hotspot-0.9.0.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\simpleclient_servlet-0.9.0.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\slf4j-api-2.0.13.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\snappy-java-1.1.10.5.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\zookeeper-3.9.7.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\zookeeper-jute-3.9.7.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\zookeeper-prometheus-metrics-3.9.7.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\conf
+2026-12-02 18:45:17,146 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:java.library.path=C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\jaafe\bin;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\local\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Users\jaafe\bin;C:\Program Files (x86)\VMware\VMware Workstation\bin;C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\bin;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Python315\Scripts;C:\Python315;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\Docker\Docker\resources\bin;C:\ProgramData\chocolatey\bin;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs;C:\Program Files\dotnet;C:\Program Files\Git\cmd;C:\Program Files\WSL;C:\Program Files (x86)\Microsoft SQL Server\160\DTS\Binn;C:\Program Files\Azure Data Studio\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn;C:\Program Files (x86)\Microsoft SQL Server\150\Tools\Binn;C:\Program Files\Microsoft SQL Server\150\Tools\Binn;C:\Program Files\Microsoft SQL Server\150\DTS\Binn;C:\Users\jaafe\AppData\Local\Microsoft\WindowsApps;C:\Users\jaafe\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\jaafe\AppData\Local\Python\bin;C:\Users\jaafe\AppData\Local\Programs\Ollama;C:\Program Files\JetBrains\IntelliJ IDEA 2026.2.3\bin;C:\Users\jaafe\AppData\Roaming\npm;C:\Users\jaafe\AppData\Roaming\Python\Python315\Scripts;C:\Users\jaafe\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Program Files\nodejs;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin\vendor_perl;C:\Program Files\Git\usr\bin\core_perl;.
+2026-12-02 18:45:17,146 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:java.io.tmpdir=C:\Users\jaafe\AppData\Local\Temp\
+2026-12-02 18:45:17,146 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:java.compiler=<NA>
+2026-12-02 18:45:17,146 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:os.name=Windows 11
+2026-12-02 18:45:17,146 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:os.arch=amd64
+2026-12-02 18:45:17,147 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:os.version=10.0
+2026-12-02 18:45:17,147 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:user.name=ASUS
+2026-12-02 18:45:17,147 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:user.home=C:\Users\jaafe
+2026-12-02 18:45:17,147 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:user.dir=D:\Hala\DS\Distributed-Systems-ZooKeeper
+2026-12-02 18:45:17,147 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:os.memory.free=235MB
+2026-12-02 18:45:17,147 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:os.memory.max=4060MB
+2026-12-02 18:45:17,147 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:os.memory.total=254MB
+2026-12-02 18:45:17,147 [myid:3] - INFO  [main:o.a.z.s.ZooKeeperServer@151] - zookeeper.enableEagerACLCheck = false
+2026-12-02 18:45:17,147 [myid:3] - INFO  [main:o.a.z.s.ZooKeeperServer@164] - zookeeper.digest.enabled = true
+2026-12-02 18:45:17,147 [myid:3] - INFO  [main:o.a.z.s.ZooKeeperServer@168] - zookeeper.closeSessionTxn.enabled = true
+2026-12-02 18:45:17,147 [myid:3] - INFO  [main:o.a.z.s.ZooKeeperServer@2292] - zookeeper.serializeLastProcessedZxid.enabled = true
+2026-12-02 18:45:17,148 [myid:3] - INFO  [main:o.a.z.s.ZooKeeperServer@1606] - zookeeper.flushDelay = 0 ms
+2026-12-02 18:45:17,148 [myid:3] - INFO  [main:o.a.z.s.ZooKeeperServer@1615] - zookeeper.maxWriteQueuePollTime = 0 ms
+2026-12-02 18:45:17,148 [myid:3] - INFO  [main:o.a.z.s.ZooKeeperServer@1624] - zookeeper.maxBatchSize=1000
+2026-12-02 18:45:17,148 [myid:3] - INFO  [main:o.a.z.s.ZooKeeperServer@289] - zookeeper.intBufferStartingSizeBytes = 1024
+2026-12-02 18:45:17,151 [myid:3] - INFO  [main:o.a.z.s.w.WatchManagerFactory@42] - Using org.apache.zookeeper.server.watch.WatchManager as watch manager
+2026-12-02 18:45:17,151 [myid:3] - INFO  [main:o.a.z.s.w.WatchManagerFactory@42] - Using org.apache.zookeeper.server.watch.WatchManager as watch manager
+2026-12-02 18:45:17,151 [myid:3] - INFO  [main:o.a.z.s.ZKDatabase@137] - zookeeper.snapshotSizeFactor = 0.33
+2026-12-02 18:45:17,151 [myid:3] - INFO  [main:o.a.z.s.ZKDatabase@157] - zookeeper.commitLogCount=500
+2026-12-02 18:45:17,165 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@2110] - Using insecure (non-TLS) quorum communication
+2026-12-02 18:45:17,165 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@2116] - Port unification disabled
+2026-12-02 18:45:17,165 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@184] - multiAddress.enabled set to false
+2026-12-02 18:45:17,165 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@209] - multiAddress.reachabilityCheckEnabled set to true
+2026-12-02 18:45:17,165 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@196] - multiAddress.reachabilityCheckTimeoutMs set to 1000
+2026-12-02 18:45:17,165 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@2578] - QuorumPeer communication is not secured! (SASL auth disabled)
+2026-12-02 18:45:17,165 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@2603] - quorum.cnxn.threads.size set to 20
+2026-12-02 18:45:17,165 [myid:3] - INFO  [main:o.a.z.s.p.FileSnap@86] - Reading snapshot D:\Hala\DS\Distributed-Systems-ZooKeeper\cluster\data\zk3\version-2\snapshot.0
+2026-12-02 18:45:17,168 [myid:3] - INFO  [main:o.a.z.s.DataTree@1763] - The digest value is empty in snapshot
+2026-12-02 18:45:17,184 [myid:3] - INFO  [main:o.a.z.s.p.FileTxnSnapLog@373] - 34 txns loaded in 7 ms
+2026-12-02 18:45:17,184 [myid:3] - INFO  [main:o.a.z.s.ZKDatabase@294] - Snapshot loaded in 19 ms, highest zxid is 0x100000022, digest is 16645281625
+2026-12-02 18:45:17,187 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@2620] - Using 10000ms as the quorum cnxn socket timeout
+2026-12-02 18:45:17,192 [myid:3] - INFO  [main:o.a.z.s.q.QuorumCnxManager$Listener@921] - Election port bind maximum retries is 3
+2026-12-02 18:45:17,198 [myid:3] - INFO  [main:o.a.z.s.q.FastLeaderElection@90] - zookeeper.fastleader.minNotificationInterval = 200 ms
+2026-12-02 18:45:17,198 [myid:3] - INFO  [main:o.a.z.s.q.FastLeaderElection@92] - zookeeper.fastleader.maxNotificationInterval = 60000 ms
+2026-12-02 18:45:17,200 [myid:3] - INFO  [main:o.a.z.a.ZKAuditProvider@42] - ZooKeeper audit is disabled.
+2026-12-02 18:45:17,201 [myid:] - INFO  [ListenerHandler-localhost/127.0.0.1:3890:o.a.z.s.q.QuorumCnxManager$Listener$ListenerHandler@1068] - 3 is accepting connections now, my election bind port: localhost/127.0.0.1:3890
+2026-12-02 18:45:17,311 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@1470] - LOOKING
+2026-12-02 18:45:17,312 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.FastLeaderElection@947] - New election. My id = 3, proposed zxid=0x100000022
+2026-12-02 18:45:17,316 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:LOOKING; n.sid:3, n.state:LOOKING, n.leader:3, n.round:0x1, n.peerEpoch:0x1, n.zxid:0x100000022, message format version:0x2, n.config version:0x0
+2026-12-02 18:45:17,323 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:LOOKING; n.sid:2, n.state:LOOKING, n.leader:2, n.round:0x2, n.peerEpoch:0x1, n.zxid:0x100000022, message format version:0x2, n.config version:0x0
+2026-12-02 18:45:17,323 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:LOOKING; n.sid:1, n.state:LOOKING, n.leader:2, n.round:0x2, n.peerEpoch:0x1, n.zxid:0x100000022, message format version:0x2, n.config version:0x0
+2026-12-02 18:45:17,324 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:LOOKING; n.sid:1, n.state:FOLLOWING, n.leader:2, n.round:0x2, n.peerEpoch:0x2, n.zxid:0x100000022, message format version:0x2, n.config version:0x0
+2026-12-02 18:45:17,325 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:LOOKING; n.sid:2, n.state:LEADING, n.leader:2, n.round:0x2, n.peerEpoch:0x2, n.zxid:0x100000022, message format version:0x2, n.config version:0x0
+2026-12-02 18:45:17,325 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:LOOKING; n.sid:3, n.state:LOOKING, n.leader:3, n.round:0x2, n.peerEpoch:0x1, n.zxid:0x100000022, message format version:0x2, n.config version:0x0
+2026-12-02 18:45:17,325 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@906] - Peer state changed: following
+2026-12-02 18:45:17,326 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@1553] - FOLLOWING
+2026-12-02 18:45:17,326 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:FOLLOWING; n.sid:1, n.state:FOLLOWING, n.leader:2, n.round:0x2, n.peerEpoch:0x2, n.zxid:0x100000022, message format version:0x2, n.config version:0x0
+2026-12-02 18:45:17,327 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:FOLLOWING; n.sid:2, n.state:LEADING, n.leader:2, n.round:0x2, n.peerEpoch:0x2, n.zxid:0x100000022, message format version:0x2, n.config version:0x0
+2026-12-02 18:45:17,327 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:FOLLOWING; n.sid:3, n.state:FOLLOWING, n.leader:3, n.round:0xffffffffffffffff, n.peerEpoch:0x1, n.zxid:0x100000022, message format version:0x2, n.config version:0x0
+2026-12-02 18:45:17,330 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@134] - leaderConnectDelayDuringRetryMs: 100
+2026-12-02 18:45:17,330 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@135] - TCP NoDelay set to: true
+2026-12-02 18:45:17,330 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@136] - zookeeper.learner.asyncSending = false
+2026-12-02 18:45:17,330 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@137] - zookeeper.learner.closeSocketAsync = false
+2026-12-02 18:45:17,332 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.BlueThrottle@141] - Weighed connection throttling is disabled
+2026-12-02 18:45:17,333 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.AuthenticationHelper@66] - zookeeper.enforce.auth.enabled = false
+2026-12-02 18:45:17,333 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.AuthenticationHelper@67] - zookeeper.enforce.auth.schemes = []
+2026-12-02 18:45:17,334 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@1416] - minSessionTimeout set to 4000 ms
+2026-12-02 18:45:17,334 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@1425] - maxSessionTimeout set to 40000 ms
+2026-12-02 18:45:17,335 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ResponseCache@50] - getData response cache size is initialized with value 400.
+2026-12-02 18:45:17,335 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ResponseCache@50] - getChildren response cache size is initialized with value 400.
+2026-12-02 18:45:17,336 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.u.RequestPathMetricsCollector@109] - zookeeper.pathStats.slotCapacity = 60
+2026-12-02 18:45:17,336 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.u.RequestPathMetricsCollector@110] - zookeeper.pathStats.slotDuration = 15
+2026-12-02 18:45:17,336 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.u.RequestPathMetricsCollector@111] - zookeeper.pathStats.maxDepth = 6
+2026-12-02 18:45:17,336 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.u.RequestPathMetricsCollector@112] - zookeeper.pathStats.initialDelay = 5
+2026-12-02 18:45:17,336 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.u.RequestPathMetricsCollector@113] - zookeeper.pathStats.delay = 5
+2026-12-02 18:45:17,336 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.u.RequestPathMetricsCollector@114] - zookeeper.pathStats.enabled = false
+2026-12-02 18:45:17,338 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@1667] - The max bytes for all large requests are set to 104857600
+2026-12-02 18:45:17,338 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@1681] - The large request threshold is set to -1
+2026-12-02 18:45:17,338 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@1636] - multiRead limits: maxOps=1000, maxResponseBytes=67108864
+2026-12-02 18:45:17,339 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@408] - Created server with tickTime 2000 ms minSessionTimeout 4000 ms maxSessionTimeout 40000 ms clientPortListenBacklog -1 dataLogdir D:\Hala\DS\Distributed-Systems-ZooKeeper\cluster\data\zk3\version-2 snapdir D:\Hala\DS\Distributed-Systems-ZooKeeper\cluster\data\zk3\version-2
+2026-12-02 18:45:17,340 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Follower@76] - FOLLOWING - LEADER ELECTION TOOK - 28 MS
+2026-12-02 18:45:17,341 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@920] - Peer state changed: following - discovery
+2026-12-02 18:45:17,344 [myid:] - INFO  [LeaderConnector-localhost/127.0.0.1:2889:o.a.z.s.q.Learner$LeaderConnector@384] - Successfully connected to leader, using address: localhost/127.0.0.1:2889
+2026-12-02 18:45:17,353 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@920] - Peer state changed: following - synchronization
+2026-12-02 18:45:17,354 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@587] - Getting a diff from the leader 0x200000016
+2026-12-02 18:45:17,354 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@925] - Peer state changed: following - synchronization - diff
+2026-12-02 18:45:17,357 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@544] - DIFF sync got first proposal 0x200000001
+2026-12-02 18:45:17,357 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@748] - Learner received NEWLEADER message
+2026-12-02 18:45:17,357 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@1914] - Dynamic reconfig is disabled, we don't store the last seen config.
+2026-12-02 18:45:17,357 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.p.FileTxnLog@290] - Creating new log file: log.200000001
+2026-12-02 18:45:17,360 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.LearnerSessionTracker@116] - Committing global session 0x20000ed4b130000
+2026-12-02 18:45:17,361 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@805] - It took 4ms to persist and commit txns in packetsCommitted. 0 outstanding txns left in packetsNotLogged
+2026-12-02 18:45:17,364 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@814] - Set the current epoch to 2
+2026-12-02 18:45:17,364 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@925] - Peer state changed: following - synchronization
+2026-12-02 18:45:17,364 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@820] - Sent NEWLEADER ack to leader with zxid 200000000
+2026-12-02 18:45:17,364 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@732] - Learner received UPTODATE message
+2026-12-02 18:45:17,368 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.CommitProcessor@490] - Configuring CommitProcessor with readBatchSize -1 commitBatchSize 1
+2026-12-02 18:45:17,368 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.CommitProcessor@451] - Configuring CommitProcessor with 12 worker threads.
+2026-12-02 18:45:17,368 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.FollowerRequestProcessor@59] - Initialized FollowerRequestProcessor with zookeeper.follower.skipLearnerRequestToNextProcessor as false
+2026-12-02 18:45:17,370 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.RequestThrottler@75] - zookeeper.request_throttler.shutdownTimeout = 10000 ms
+2026-12-02 18:45:17,379 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@843] - 0 txns have been logged asynchronously
+2026-12-02 18:45:17,379 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@848] - 0 txns have been committed
+2026-12-02 18:45:17,379 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@920] - Peer state changed: following - broadcast
+2026-12-02 18:45:17,716 [myid:] - WARN  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Follower@167] - Got zxid 0x200000017 expected 0x1
+2026-12-02 18:45:23,830 [myid:] - INFO  [NIOWorkerThread-1:o.a.z.s.c.FourLetterCommands@223] - The list of known four letter word commands is : [{1936881266=srvr, 1937006964=stat, 2003003491=wchc, 1685417328=dump, 1668445044=crst, 1936880500=srst, 1701738089=envi, 1668247142=conf, -720899=telnet close, 1751217000=hash, 2003003507=wchs, 2003003504=wchp, 1684632179=dirs, 1668247155=cons, 1835955314=mntr, 1769173615=isro, 1920298859=ruok, 1735683435=gtmk, 1937010027=stmk}]
+2026-12-02 18:45:23,831 [myid:] - INFO  [NIOWorkerThread-1:o.a.z.s.c.FourLetterCommands@224] - The list of enabled four letter word commands is : [[stat, ruok, conf, mntr, srvr]]
+2026-12-02 18:45:23,831 [myid:] - INFO  [NIOWorkerThread-1:o.a.z.s.NIOServerCnxn@532] - Processing srvr command from /127.0.0.1:55806
+2026-12-02 18:45:24,756 [myid:] - INFO  [CommitProcessor:3:o.a.z.s.q.LearnerSessionTracker@116] - Committing global session 0x20000ed4b130001
+2026-12-02 18:45:24,954 [myid:] - WARN  [RecvWorker:2:o.a.z.s.q.QuorumCnxManager$RecvWorker@1399] - Connection broken for id 2, my id = 3
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:318)
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:346)
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:796)
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:1099)
+	at java.base/java.io.BufferedInputStream.fill(BufferedInputStream.java:291)
+	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:347)
+	at java.base/java.io.BufferedInputStream.implRead(BufferedInputStream.java:420)
+	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:399)
+	at java.base/java.io.DataInputStream.readFully(DataInputStream.java:208)
+	at java.base/java.io.DataInputStream.readInt(DataInputStream.java:385)
+	at org.apache.zookeeper.server.quorum.QuorumCnxManager$RecvWorker.run(QuorumCnxManager.java:1387)
+2026-12-02 18:45:24,954 [myid:] - WARN  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Follower@127] - Exception when following the leader
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:318)
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:346)
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:796)
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:1099)
+	at java.base/java.io.BufferedInputStream.fill(BufferedInputStream.java:291)
+	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:347)
+	at java.base/java.io.BufferedInputStream.implRead(BufferedInputStream.java:420)
+	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:399)
+	at java.base/java.io.DataInputStream.readFully(DataInputStream.java:208)
+	at java.base/java.io.DataInputStream.readInt(DataInputStream.java:385)
+	at org.apache.jute.BinaryInputArchive.readInt(BinaryInputArchive.java:98)
+	at org.apache.zookeeper.server.quorum.QuorumPacket.deserialize(QuorumPacket.java:93)
+	at org.apache.jute.BinaryInputArchive.readRecord(BinaryInputArchive.java:136)
+	at org.apache.zookeeper.server.quorum.Learner.readPacket(Learner.java:232)
+	at org.apache.zookeeper.server.quorum.Follower.followLeader(Follower.java:123)
+	at org.apache.zookeeper.server.quorum.QuorumPeer.run(QuorumPeer.java:1555)
+2026-12-02 18:45:24,956 [myid:] - WARN  [RecvWorker:2:o.a.z.s.q.QuorumCnxManager$RecvWorker@1405] - Interrupting SendWorker thread from RecvWorker. sid: 2. myId: 3
+2026-12-02 18:45:24,957 [myid:] - WARN  [SendWorker:2:o.a.z.s.q.QuorumCnxManager$SendWorker@1285] - Interrupted while waiting for message on queue
+java.lang.InterruptedException: null
+	at java.base/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1804)
+	at org.apache.zookeeper.util.CircularBlockingQueue.poll(CircularBlockingQueue.java:105)
+	at org.apache.zookeeper.server.quorum.QuorumCnxManager.pollSendQueue(QuorumCnxManager.java:1450)
+	at org.apache.zookeeper.server.quorum.QuorumCnxManager.access$900(QuorumCnxManager.java:99)
+	at org.apache.zookeeper.server.quorum.QuorumCnxManager$SendWorker.run(QuorumCnxManager.java:1274)
+2026-12-02 18:45:24,957 [myid:] - WARN  [SendWorker:2:o.a.z.s.q.QuorumCnxManager$SendWorker@1297] - Send worker leaving thread id 2 my id = 3
+2026-12-02 18:45:24,957 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Follower@141] - Disconnected from leader (with address: localhost/127.0.0.1:2889). Was connected for 7612ms. Sync state: true
+2026-12-02 18:45:24,958 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Follower@284] - shutdown Follower
+2026-12-02 18:45:24,958 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@945] - Shutting down
+2026-12-02 18:45:24,958 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.SyncRequestProcessor@255] - Shutting down
+2026-12-02 18:45:24,958 [myid:] - INFO  [SyncThread:3:o.a.z.s.SyncRequestProcessor@224] - SyncRequestProcessor exited!
+2026-12-02 18:45:24,958 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.RequestThrottler@256] - Shutting down
+2026-12-02 18:45:24,958 [myid:] - INFO  [RequestThrottler:o.a.z.s.RequestThrottler@217] - Draining request throttler queue
+2026-12-02 18:45:24,958 [myid:] - INFO  [RequestThrottler:o.a.z.s.RequestThrottler@195] - RequestThrottler shutdown. Dropped 0 requests
+2026-12-02 18:45:24,959 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.FollowerRequestProcessor@172] - Shutting down
+2026-12-02 18:45:24,959 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.CommitProcessor@631] - Shutting down
+2026-12-02 18:45:24,959 [myid:] - INFO  [FollowerRequestProcessor:3:o.a.z.s.q.FollowerRequestProcessor@128] - FollowerRequestProcessor exited loop!
+2026-12-02 18:45:24,959 [myid:] - INFO  [CommitProcessor:3:o.a.z.s.q.CommitProcessor@419] - CommitProcessor exited loop!
+2026-12-02 18:45:24,959 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.FinalRequestProcessor@713] - shutdown of request processor complete
+2026-12-02 18:45:24,967 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@920] - Peer state changed: looking
+2026-12-02 18:45:24,967 [myid:] - WARN  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@1601] - PeerState set to LOOKING
+2026-12-02 18:45:24,968 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@1470] - LOOKING
+2026-12-02 18:45:24,968 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.FastLeaderElection@947] - New election. My id = 3, proposed zxid=0x200000028
+2026-12-02 18:45:24,969 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:LOOKING; n.sid:1, n.state:LOOKING, n.leader:1, n.round:0x3, n.peerEpoch:0x2, n.zxid:0x200000028, message format version:0x2, n.config version:0x0
+2026-12-02 18:45:24,970 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:LOOKING; n.sid:3, n.state:LOOKING, n.leader:3, n.round:0x3, n.peerEpoch:0x2, n.zxid:0x200000028, message format version:0x2, n.config version:0x0
+2026-12-02 18:45:24,971 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:LOOKING; n.sid:1, n.state:LOOKING, n.leader:3, n.round:0x3, n.peerEpoch:0x2, n.zxid:0x200000028, message format version:0x2, n.config version:0x0
+2026-12-02 18:45:24,980 [myid:] - WARN  [QuorumConnectionThread-[myid=3]-3:o.a.z.s.q.QuorumCnxManager@398] - Cannot open channel to 2 at election address localhost/127.0.0.1:3889
+java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:694)
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:542)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:592)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:751)
+	at org.apache.zookeeper.server.quorum.QuorumCnxManager.initiateConnection(QuorumCnxManager.java:381)
+	at org.apache.zookeeper.server.quorum.QuorumCnxManager$QuorumConnectionReqThread.run(QuorumCnxManager.java:455)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-12-02 18:45:25,172 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@906] - Peer state changed: leading
+2026-12-02 18:45:25,172 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@1565] - LEADING
+2026-12-02 18:45:25,174 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.LearnerMaster@47] - zookeeper.leader.maxConcurrentSnapSyncs = 10
+2026-12-02 18:45:25,174 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.LearnerMaster@50] - zookeeper.leader.maxConcurrentDiffSyncs = 100
+2026-12-02 18:45:25,174 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Leader@86] - TCP NoDelay set to: true
+2026-12-02 18:45:25,175 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Leader@153] - zookeeper.leader.ackLoggingFrequency = 1000
+2026-12-02 18:45:25,175 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Leader@1416] - zookeeper.leader.maxTimeToWaitForEpoch = -1ms
+2026-12-02 18:45:25,175 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.AuthenticationHelper@66] - zookeeper.enforce.auth.enabled = false
+2026-12-02 18:45:25,175 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.AuthenticationHelper@67] - zookeeper.enforce.auth.schemes = []
+2026-12-02 18:45:25,175 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@1416] - minSessionTimeout set to 4000 ms
+2026-12-02 18:45:25,176 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@1425] - maxSessionTimeout set to 40000 ms
+2026-12-02 18:45:25,176 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ResponseCache@50] - getData response cache size is initialized with value 400.
+2026-12-02 18:45:25,176 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ResponseCache@50] - getChildren response cache size is initialized with value 400.
+2026-12-02 18:45:25,176 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.u.RequestPathMetricsCollector@109] - zookeeper.pathStats.slotCapacity = 60
+2026-12-02 18:45:25,176 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.u.RequestPathMetricsCollector@110] - zookeeper.pathStats.slotDuration = 15
+2026-12-02 18:45:25,176 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.u.RequestPathMetricsCollector@111] - zookeeper.pathStats.maxDepth = 6
+2026-12-02 18:45:25,176 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.u.RequestPathMetricsCollector@112] - zookeeper.pathStats.initialDelay = 5
+2026-12-02 18:45:25,176 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.u.RequestPathMetricsCollector@113] - zookeeper.pathStats.delay = 5
+2026-12-02 18:45:25,176 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.u.RequestPathMetricsCollector@114] - zookeeper.pathStats.enabled = false
+2026-12-02 18:45:25,176 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@1667] - The max bytes for all large requests are set to 104857600
+2026-12-02 18:45:25,176 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@1681] - The large request threshold is set to -1
+2026-12-02 18:45:25,177 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@1636] - multiRead limits: maxOps=1000, maxResponseBytes=67108864
+2026-12-02 18:45:25,177 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@408] - Created server with tickTime 2000 ms minSessionTimeout 4000 ms maxSessionTimeout 40000 ms clientPortListenBacklog -1 dataLogdir D:\Hala\DS\Distributed-Systems-ZooKeeper\cluster\data\zk3\version-2 snapdir D:\Hala\DS\Distributed-Systems-ZooKeeper\cluster\data\zk3\version-2
+2026-12-02 18:45:25,179 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Leader@637] - LEADING - LEADER ELECTION TOOK - 210 MS
+2026-12-02 18:45:25,180 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@920] - Peer state changed: leading - discovery
+2026-12-02 18:45:25,181 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.p.FileTxnSnapLog@481] - Snapshotting: 0x200000028 to D:\Hala\DS\Distributed-Systems-ZooKeeper\cluster\data\zk3\version-2\snapshot.200000028
+2026-12-02 18:45:25,182 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@609] - Snapshot taken in 1 ms
+2026-12-02 18:45:25,290 [myid:] - INFO  [LearnerCnxAcceptorHandler-localhost/127.0.0.1:2890:o.a.z.s.q.LearnerHandler@76] - zookeeper.leader.closeSocketAsync = false
+2026-12-02 18:45:25,292 [myid:] - INFO  [LearnerHandler-/127.0.0.1:55816:o.a.z.s.q.LearnerHandler@511] - Follower sid: 1 : info : localhost:2888:3888:participant
+2026-12-02 18:45:25,298 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@1914] - Dynamic reconfig is disabled, we don't store the last seen config.
+2026-12-02 18:45:25,300 [myid:] - INFO  [LearnerHandler-/127.0.0.1:55816:o.a.z.s.ZKDatabase@358] - On disk txn sync enabled with snapshotSizeFactor 0.33
+2026-12-02 18:45:25,300 [myid:] - INFO  [LearnerHandler-/127.0.0.1:55816:o.a.z.s.q.LearnerHandler@806] - Synchronizing with Learner sid: 1 maxCommittedLog=0x200000028 minCommittedLog=0x100000001 lastProcessedZxid=0x200000028 peerLastZxid=0x200000028
+2026-12-02 18:45:25,300 [myid:] - INFO  [LearnerHandler-/127.0.0.1:55816:o.a.z.s.q.LearnerHandler@851] - Sending DIFF zxid=0x200000028 for peer sid: 1
+2026-12-02 18:45:25,303 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@920] - Peer state changed: leading - synchronization
+2026-12-02 18:45:25,306 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Leader@1566] - Have quorum of supporters, sids: [[1, 3]]; starting up and setting last processed zxid: 0x300000000
+2026-12-02 18:45:25,306 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Leader@1588] - Dynamic reconfig feature is disabled, skip designatedLeader calculation and reconfig processing.
+2026-12-02 18:45:25,307 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.CommitProcessor@490] - Configuring CommitProcessor with readBatchSize -1 commitBatchSize 1
+2026-12-02 18:45:25,307 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.CommitProcessor@451] - Configuring CommitProcessor with 12 worker threads.
+2026-12-02 18:45:25,308 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.ProposalRequestProcessor@57] - zookeeper.forward_learner_requests_to_commit_processor_disabled = false
+2026-12-02 18:45:25,310 [myid:] - INFO  [ProcessThread(sid:3 cport:-1)::o.a.z.s.PrepRequestProcessor@140] - PrepRequestProcessor (sid:3) started, reconfigEnabled=false
+2026-12-02 18:45:25,310 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ContainerManager@83] - Using checkIntervalMs=60000 maxPerMinute=10000 maxNeverUsedIntervalMs=0
+2026-12-02 18:45:25,313 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@920] - Peer state changed: leading - broadcast
+2026-12-02 18:45:34,109 [myid:] - INFO  [NIOWorkerThread-9:o.a.z.s.NIOServerCnxn@532] - Processing srvr command from /127.0.0.1:55821
+2026-12-02 18:45:35,082 [myid:] - INFO  [CommitProcessor:3:o.a.z.s.q.LeaderSessionTracker@104] - Committing global session 0x30000ed92330000
+2026-12-02 18:45:35,102 [myid:] - INFO  [RequestThrottler:o.a.z.s.q.QuorumZooKeeperServer@156] - Submitting global closeSession request for session 0x30000ed92330000
+2026-12-02 18:45:35,831 [myid:] - INFO  [ListenerHandler-localhost/127.0.0.1:3890:o.a.z.s.q.QuorumCnxManager$Listener$ListenerHandler@1073] - Received connection request from /127.0.0.1:55825
+2026-12-02 18:45:35,835 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:LEADING; n.sid:2, n.state:LOOKING, n.leader:2, n.round:0x1, n.peerEpoch:0x2, n.zxid:0x200000028, message format version:0x2, n.config version:0x0
+2026-12-02 18:45:35,836 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:LEADING; n.sid:2, n.state:LOOKING, n.leader:3, n.round:0x3, n.peerEpoch:0x2, n.zxid:0x200000028, message format version:0x2, n.config version:0x0
+2026-12-02 18:45:35,854 [myid:] - INFO  [LearnerHandler-/127.0.0.1:55827:o.a.z.s.q.LearnerHandler@511] - Follower sid: 2 : info : localhost:2889:3889:participant
+2026-12-02 18:45:35,858 [myid:] - INFO  [LearnerHandler-/127.0.0.1:55827:o.a.z.s.ZKDatabase@358] - On disk txn sync enabled with snapshotSizeFactor 0.33
+2026-12-02 18:45:35,858 [myid:] - INFO  [LearnerHandler-/127.0.0.1:55827:o.a.z.s.q.LearnerHandler@806] - Synchronizing with Learner sid: 2 maxCommittedLog=0x300000016 minCommittedLog=0x100000001 lastProcessedZxid=0x300000016 peerLastZxid=0x200000028
+2026-12-02 18:45:35,858 [myid:] - INFO  [LearnerHandler-/127.0.0.1:55827:o.a.z.s.q.LearnerHandler@870] - Using committedLog for peer sid: 2
+2026-12-02 18:45:35,859 [myid:] - INFO  [LearnerHandler-/127.0.0.1:55827:o.a.z.s.q.LearnerHandler@978] - Sending DIFF zxid=0x300000016  for peer sid: 2
+2026-12-02 18:45:42,354 [myid:] - INFO  [NIOWorkerThread-7:o.a.z.s.NIOServerCnxn@532] - Processing srvr command from /127.0.0.1:55830
+2026-12-02 18:45:43,335 [myid:] - INFO  [CommitProcessor:3:o.a.z.s.q.LeaderSessionTracker@104] - Committing global session 0x30000ed92330001
+2026-12-02 18:45:43,351 [myid:] - INFO  [RequestThrottler:o.a.z.s.q.QuorumZooKeeperServer@156] - Submitting global closeSession request for session 0x30000ed92330001
+2026-12-02 18:45:43,491 [myid:] - WARN  [NIOWorkerThread-10:o.a.z.s.NIOServerCnxn@393] - Close of session 0x30000ed08560000
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:401)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:434)
+	at org.apache.zookeeper.server.NIOServerCnxn.doIO(NIOServerCnxn.java:336)
+	at org.apache.zookeeper.server.NIOServerCnxnFactory$IOWorkRequest.doWork(NIOServerCnxnFactory.java:508)
+	at org.apache.zookeeper.server.WorkerService$ScheduledWorkRequest.run(WorkerService.java:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-12-02 18:45:49,848 [myid:] - INFO  [SessionTracker:o.a.z.s.ZooKeeperServer@751] - Expiring session 0x30000ed08560000, timeout of 6000ms exceeded
+2026-12-02 18:45:49,848 [myid:] - INFO  [RequestThrottler:o.a.z.s.q.QuorumZooKeeperServer@156] - Submitting global closeSession request for session 0x30000ed08560000
+2026-12-02 18:45:53,621 [myid:] - INFO  [NIOWorkerThread-22:o.a.z.s.NIOServerCnxn@532] - Processing srvr command from /127.0.0.1:55834
+2026-12-02 18:45:54,414 [myid:] - INFO  [CommitProcessor:3:o.a.z.s.q.LeaderSessionTracker@104] - Committing global session 0x10000ed922f0000
+2026-12-02 18:45:54,932 [myid:] - INFO  [CommitProcessor:3:o.a.z.s.q.LeaderSessionTracker@104] - Committing global session 0x10000ed922f0001
+2026-12-02 18:46:00,688 [myid:] - INFO  [NIOWorkerThread-20:o.a.z.s.NIOServerCnxn@532] - Processing srvr command from /127.0.0.1:55839
+2026-12-02 18:46:02,389 [myid:] - INFO  [CommitProcessor:3:o.a.z.s.q.LeaderSessionTracker@104] - Committing global session 0x20000edbb6f0000
+2026-12-02 18:46:02,600 [myid:] - INFO  [NIOWorkerThread-4:o.a.z.s.NIOServerCnxn@532] - Processing srvr command from /[0:0:0:0:0:0:0:1]:55843
+2026-12-02 18:46:02,646 [myid:] - INFO  [NIOWorkerThread-5:o.a.z.s.NIOServerCnxn@532] - Processing srvr command from /[0:0:0:0:0:0:0:1]:55846
+2026-12-02 18:46:02,677 [myid:] - INFO  [NIOWorkerThread-6:o.a.z.s.NIOServerCnxn@532] - Processing srvr command from /[0:0:0:0:0:0:0:1]:55849
+2026-12-02 18:46:02,723 [myid:] - INFO  [NIOWorkerThread-7:o.a.z.s.NIOServerCnxn@532] - Processing srvr command from /[0:0:0:0:0:0:0:1]:55852
+2026-12-02 18:46:02,728 [myid:] - WARN  [RecvWorker:1:o.a.z.s.q.QuorumCnxManager$RecvWorker@1399] - Connection broken for id 1, my id = 3
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:318)
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:346)
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:796)
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:1099)
+	at java.base/java.io.BufferedInputStream.fill(BufferedInputStream.java:291)
+	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:347)
+	at java.base/java.io.BufferedInputStream.implRead(BufferedInputStream.java:420)
+	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:399)
+	at java.base/java.io.DataInputStream.readFully(DataInputStream.java:208)
+	at java.base/java.io.DataInputStream.readInt(DataInputStream.java:385)
+	at org.apache.zookeeper.server.quorum.QuorumCnxManager$RecvWorker.run(QuorumCnxManager.java:1387)
+2026-12-02 18:46:02,728 [myid:] - ERROR [LearnerHandler-/127.0.0.1:55816:o.a.z.s.q.LearnerHandler@720] - Unexpected exception in LearnerHandler: 
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:318)
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:346)
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:796)
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:1099)
+	at java.base/java.io.BufferedInputStream.fill(BufferedInputStream.java:291)
+	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:347)
+	at java.base/java.io.BufferedInputStream.implRead(BufferedInputStream.java:420)
+	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:399)
+	at java.base/java.io.DataInputStream.readFully(DataInputStream.java:208)
+	at java.base/java.io.DataInputStream.readInt(DataInputStream.java:385)
+	at org.apache.jute.BinaryInputArchive.readInt(BinaryInputArchive.java:98)
+	at org.apache.zookeeper.server.quorum.QuorumPacket.deserialize(QuorumPacket.java:93)
+	at org.apache.jute.BinaryInputArchive.readRecord(BinaryInputArchive.java:136)
+	at org.apache.zookeeper.server.quorum.LearnerHandler.run(LearnerHandler.java:657)
+2026-12-02 18:46:02,728 [myid:] - WARN  [RecvWorker:1:o.a.z.s.q.QuorumCnxManager$RecvWorker@1405] - Interrupting SendWorker thread from RecvWorker. sid: 1. myId: 3
+2026-12-02 18:46:02,728 [myid:] - INFO  [LearnerHandler-/127.0.0.1:55816:o.a.z.s.q.LearnerHandler@1160] - Synchronously closing socket to learner 1.
+2026-12-02 18:46:02,728 [myid:] - WARN  [LearnerHandler-/127.0.0.1:55816:o.a.z.s.q.LearnerHandler@736] - ******* GOODBYE /127.0.0.1:55816 ********
+2026-12-02 18:46:02,728 [myid:] - WARN  [SendWorker:1:o.a.z.s.q.QuorumCnxManager$SendWorker@1285] - Interrupted while waiting for message on queue
+java.lang.InterruptedException: null
+	at java.base/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.awaitNanos(AbstractQueuedSynchronizer.java:1804)
+	at org.apache.zookeeper.util.CircularBlockingQueue.poll(CircularBlockingQueue.java:105)
+	at org.apache.zookeeper.server.quorum.QuorumCnxManager.pollSendQueue(QuorumCnxManager.java:1450)
+	at org.apache.zookeeper.server.quorum.QuorumCnxManager.access$900(QuorumCnxManager.java:99)
+	at org.apache.zookeeper.server.quorum.QuorumCnxManager$SendWorker.run(QuorumCnxManager.java:1274)
+2026-12-02 18:46:02,729 [myid:] - WARN  [SendWorker:1:o.a.z.s.q.QuorumCnxManager$SendWorker@1297] - Send worker leaving thread id 1 my id = 3
+2026-12-02 18:46:31,062 [myid:] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@177] - Reading configuration from: D:\Hala\DS\Distributed-Systems-ZooKeeper\cluster\conf\zoo3.cfg
+2026-12-02 18:46:31,068 [myid:] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@440] - clientPortAddress is 0.0.0.0:2183
+2026-12-02 18:46:31,069 [myid:] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@444] - secureClientPort is not set
+2026-12-02 18:46:31,069 [myid:] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@460] - observerMasterPort is not set
+2026-12-02 18:46:31,069 [myid:] - INFO  [main:o.a.z.s.q.QuorumPeerConfig@477] - metricsProvider.className is org.apache.zookeeper.metrics.impl.DefaultMetricsProvider
+2026-12-02 18:46:31,083 [myid:3] - INFO  [main:o.a.z.s.DatadirCleanupManager@78] - autopurge.snapRetainCount set to 3
+2026-12-02 18:46:31,083 [myid:3] - INFO  [main:o.a.z.s.DatadirCleanupManager@79] - autopurge.purgeInterval set to 24
+2026-12-02 18:46:31,084 [myid:] - INFO  [PurgeTask:o.a.z.s.DatadirCleanupManager$PurgeTask@139] - Purge task started.
+2026-12-02 18:46:31,084 [myid:3] - INFO  [main:o.a.z.j.ManagedUtil@46] - Log4j 1.2 jmx support not found; jmx disabled.
+2026-12-02 18:46:31,084 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeerMain@152] - Starting quorum peer, myid=3
+2026-12-02 18:46:31,086 [myid:] - INFO  [PurgeTask:o.a.z.s.p.FileTxnSnapLog@125] - zookeeper.snapshot.trust.empty : false
+2026-12-02 18:46:31,091 [myid:] - INFO  [PurgeTask:o.a.z.s.p.SnapStream@61] - zookeeper.snapshot.compression.method = CHECKED
+2026-12-02 18:46:31,094 [myid:3] - INFO  [main:o.a.z.s.ServerMetrics@64] - ServerMetrics initialized with provider org.apache.zookeeper.metrics.impl.DefaultMetricsProvider@1df82230
+2026-12-02 18:46:31,099 [myid:] - INFO  [PurgeTask:o.a.z.s.DatadirCleanupManager$PurgeTask@145] - Purge task completed.
+2026-12-02 18:46:31,109 [myid:3] - INFO  [main:o.a.z.s.a.DigestAuthenticationProvider@51] - ACL digest algorithm is: SHA1
+2026-12-02 18:46:31,109 [myid:3] - INFO  [main:o.a.z.s.a.DigestAuthenticationProvider@65] - zookeeper.DigestAuthenticationProvider.enabled = true
+2026-12-02 18:46:31,113 [myid:3] - INFO  [main:o.a.z.s.ServerCnxnFactory@172] - Using org.apache.zookeeper.server.NIOServerCnxnFactory as server connection factory
+2026-12-02 18:46:31,114 [myid:3] - WARN  [main:o.a.z.s.ServerCnxnFactory@337] - maxCnxns is not configured, using default value 0.
+2026-12-02 18:46:31,115 [myid:3] - INFO  [main:o.a.z.s.NIOServerCnxnFactory@652] - Configuring NIO connection handler with 10s sessionless connection timeout, 2 selector thread(s), 24 worker threads, and 64 kB direct buffers.
+2026-12-02 18:46:31,177 [myid:3] - INFO  [main:o.a.z.s.NIOServerCnxnFactory@660] - binding to port 0.0.0.0/0.0.0.0:2183
+2026-12-02 18:46:31,183 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@801] - zookeeper.quorumCnxnTimeoutMs=-1
+2026-12-02 18:46:31,187 [myid:3] - INFO  [main:o.a.z.c.X509Util@84] - Setting -D jdk.tls.rejectClientInitiatedRenegotiation=true to disable client-initiated TLS renegotiation
+2026-12-02 18:46:31,187 [myid:3] - INFO  [main:o.a.z.s.p.FileTxnSnapLog@125] - zookeeper.snapshot.trust.empty : false
+2026-12-02 18:46:31,188 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@1786] - Local sessions disabled
+2026-12-02 18:46:31,188 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@1797] - Local session upgrading disabled
+2026-12-02 18:46:31,188 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@1764] - tickTime set to 2000
+2026-12-02 18:46:31,188 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@1808] - minSessionTimeout set to 4000
+2026-12-02 18:46:31,188 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@1819] - maxSessionTimeout set to 40000
+2026-12-02 18:46:31,188 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@1844] - initLimit set to 10
+2026-12-02 18:46:31,188 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@2031] - syncLimit set to 5
+2026-12-02 18:46:31,188 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@2046] - connectToLearnerMasterLimit set to 0
+2026-12-02 18:46:31,196 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] - 
+2026-12-02 18:46:31,196 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] -   ______                  _                                          
+2026-12-02 18:46:31,196 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] -  |___  /                 | |                                         
+2026-12-02 18:46:31,196 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] -     / /    ___     ___   | | __   ___    ___   _ __     ___   _ __   
+2026-12-02 18:46:31,196 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] -    / /    / _ \   / _ \  | |/ /  / _ \  / _ \ | '_ \   / _ \ | '__|
+2026-12-02 18:46:31,196 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] -   / /__  | (_) | | (_) | |   <  |  __/ |  __/ | |_) | |  __/ | |    
+2026-12-02 18:46:31,196 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] -  /_____|  \___/   \___/  |_|\_\  \___|  \___| | .__/   \___| |_|
+2026-12-02 18:46:31,196 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] -                                               | |                     
+2026-12-02 18:46:31,196 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] -                                               |_|                     
+2026-12-02 18:46:31,196 [myid:3] - INFO  [main:o.a.z.ZookeeperBanner@42] - 
+2026-12-02 18:46:31,201 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:zookeeper.version=3.9.7-0cc8919035e246f6a6e3ebb4ef1df15c4243bce7, built on 2026-10-22 14:12 UTC
+2026-12-02 18:46:31,201 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:host.name=10.2.0.2
+2026-12-02 18:46:31,201 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:java.version=21.0.12.1
+2026-12-02 18:46:31,201 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:java.vendor=Eclipse Adoptium
+2026-12-02 18:46:31,201 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:java.home=C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot
+2026-12-02 18:46:31,201 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:java.class.path=D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\audience-annotations-0.12.0.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\commons-cli-1.5.0.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\commons-io-2.17.0.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jackson-annotations-2.22.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jackson-core-2.22.3.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jackson-databind-2.22.3.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\javax.servlet-api-3.1.0.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jetty-http-9.4.58.v20250814.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jetty-io-9.4.58.v20250814.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jetty-security-9.4.58.v20250814.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jetty-server-9.4.58.v20250814.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jetty-servlet-9.4.58.v20250814.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jetty-util-9.4.58.v20250814.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jetty-util-ajax-9.4.58.v20250814.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\jline-3.30.14-jdk8.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\logback-classic-1.3.15.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\logback-core-1.3.15.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\metrics-core-4.1.12.1.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-buffer-4.1.138.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-codec-4.1.138.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-common-4.1.138.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-handler-4.1.138.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-resolver-4.1.138.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-tcnative-boringssl-static-2.0.84.Final-linux-aarch_64.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-tcnative-boringssl-static-2.0.84.Final-linux-x86_64.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-tcnative-boringssl-static-2.0.84.Final-osx-aarch_64.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-tcnative-boringssl-static-2.0.84.Final-osx-x86_64.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-tcnative-boringssl-static-2.0.84.Final-windows-x86_64.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-tcnative-boringssl-static-2.0.84.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-tcnative-classes-2.0.84.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-transport-4.1.138.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-transport-classes-epoll-4.1.138.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-transport-native-epoll-4.1.138.Final-linux-x86_64.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\netty-transport-native-unix-common-4.1.138.Final.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\simpleclient-0.9.0.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\simpleclient_common-0.9.0.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\simpleclient_hotspot-0.9.0.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\simpleclient_servlet-0.9.0.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\slf4j-api-2.0.13.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\snappy-java-1.1.10.5.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\zookeeper-3.9.7.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\zookeeper-jute-3.9.7.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\lib\zookeeper-prometheus-metrics-3.9.7.jar;D:\Hala\DS\Distributed-Systems-ZooKeeper\zookeeper\conf
+2026-12-02 18:46:31,201 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:java.library.path=C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\jaafe\bin;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\local\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin;C:\Users\jaafe\bin;C:\Program Files (x86)\VMware\VMware Workstation\bin;C:\Program Files\Eclipse Adoptium\jdk-21.0.12.101-hotspot\bin;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Python315\Scripts;C:\Python315;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files\Docker\Docker\resources\bin;C:\ProgramData\chocolatey\bin;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs;C:\Program Files\dotnet;C:\Program Files\Git\cmd;C:\Program Files\WSL;C:\Program Files (x86)\Microsoft SQL Server\160\DTS\Binn;C:\Program Files\Azure Data Studio\bin;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn;C:\Program Files (x86)\Microsoft SQL Server\150\Tools\Binn;C:\Program Files\Microsoft SQL Server\150\Tools\Binn;C:\Program Files\Microsoft SQL Server\150\DTS\Binn;C:\Users\jaafe\AppData\Local\Microsoft\WindowsApps;C:\Users\jaafe\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\jaafe\AppData\Local\Python\bin;C:\Users\jaafe\AppData\Local\Programs\Ollama;C:\Program Files\JetBrains\IntelliJ IDEA 2026.2.3\bin;C:\Users\jaafe\AppData\Roaming\npm;C:\Users\jaafe\AppData\Roaming\Python\Python315\Scripts;C:\Users\jaafe\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Program Files\nodejs;C:\Program Files\Git\ucrt64\bin;C:\Program Files\Git\usr\bin\vendor_perl;C:\Program Files\Git\usr\bin\core_perl;.
+2026-12-02 18:46:31,201 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:java.io.tmpdir=C:\Users\jaafe\AppData\Local\Temp\
+2026-12-02 18:46:31,202 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:java.compiler=<NA>
+2026-12-02 18:46:31,202 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:os.name=Windows 11
+2026-12-02 18:46:31,202 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:os.arch=amd64
+2026-12-02 18:46:31,202 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:os.version=10.0
+2026-12-02 18:46:31,202 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:user.name=ASUS
+2026-12-02 18:46:31,202 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:user.home=C:\Users\jaafe
+2026-12-02 18:46:31,202 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:user.dir=D:\Hala\DS\Distributed-Systems-ZooKeeper
+2026-12-02 18:46:31,202 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:os.memory.free=235MB
+2026-12-02 18:46:31,202 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:os.memory.max=4060MB
+2026-12-02 18:46:31,202 [myid:3] - INFO  [main:o.a.z.Environment@98] - Server environment:os.memory.total=254MB
+2026-12-02 18:46:31,202 [myid:3] - INFO  [main:o.a.z.s.ZooKeeperServer@151] - zookeeper.enableEagerACLCheck = false
+2026-12-02 18:46:31,203 [myid:3] - INFO  [main:o.a.z.s.ZooKeeperServer@164] - zookeeper.digest.enabled = true
+2026-12-02 18:46:31,203 [myid:3] - INFO  [main:o.a.z.s.ZooKeeperServer@168] - zookeeper.closeSessionTxn.enabled = true
+2026-12-02 18:46:31,203 [myid:3] - INFO  [main:o.a.z.s.ZooKeeperServer@2292] - zookeeper.serializeLastProcessedZxid.enabled = true
+2026-12-02 18:46:31,203 [myid:3] - INFO  [main:o.a.z.s.ZooKeeperServer@1606] - zookeeper.flushDelay = 0 ms
+2026-12-02 18:46:31,203 [myid:3] - INFO  [main:o.a.z.s.ZooKeeperServer@1615] - zookeeper.maxWriteQueuePollTime = 0 ms
+2026-12-02 18:46:31,203 [myid:3] - INFO  [main:o.a.z.s.ZooKeeperServer@1624] - zookeeper.maxBatchSize=1000
+2026-12-02 18:46:31,203 [myid:3] - INFO  [main:o.a.z.s.ZooKeeperServer@289] - zookeeper.intBufferStartingSizeBytes = 1024
+2026-12-02 18:46:31,206 [myid:3] - INFO  [main:o.a.z.s.w.WatchManagerFactory@42] - Using org.apache.zookeeper.server.watch.WatchManager as watch manager
+2026-12-02 18:46:31,206 [myid:3] - INFO  [main:o.a.z.s.w.WatchManagerFactory@42] - Using org.apache.zookeeper.server.watch.WatchManager as watch manager
+2026-12-02 18:46:31,206 [myid:3] - INFO  [main:o.a.z.s.ZKDatabase@137] - zookeeper.snapshotSizeFactor = 0.33
+2026-12-02 18:46:31,206 [myid:3] - INFO  [main:o.a.z.s.ZKDatabase@157] - zookeeper.commitLogCount=500
+2026-12-02 18:46:31,220 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@2110] - Using insecure (non-TLS) quorum communication
+2026-12-02 18:46:31,220 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@2116] - Port unification disabled
+2026-12-02 18:46:31,220 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@184] - multiAddress.enabled set to false
+2026-12-02 18:46:31,220 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@209] - multiAddress.reachabilityCheckEnabled set to true
+2026-12-02 18:46:31,220 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@196] - multiAddress.reachabilityCheckTimeoutMs set to 1000
+2026-12-02 18:46:31,220 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@2578] - QuorumPeer communication is not secured! (SASL auth disabled)
+2026-12-02 18:46:31,221 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@2603] - quorum.cnxn.threads.size set to 20
+2026-12-02 18:46:31,221 [myid:3] - INFO  [main:o.a.z.s.p.FileSnap@86] - Reading snapshot D:\Hala\DS\Distributed-Systems-ZooKeeper\cluster\data\zk3\version-2\snapshot.200000028
+2026-12-02 18:46:31,225 [myid:3] - INFO  [main:o.a.z.s.DataTree@1756] - The digest in the snapshot has digest version of 2, with zxid as 0x200000028, and digest value as 14278075780
+2026-12-02 18:46:31,240 [myid:3] - INFO  [main:o.a.z.a.ZKAuditProvider@42] - ZooKeeper audit is disabled.
+2026-12-02 18:46:31,244 [myid:3] - INFO  [main:o.a.z.s.p.FileTxnSnapLog@373] - 77 txns loaded in 9 ms
+2026-12-02 18:46:31,244 [myid:3] - INFO  [main:o.a.z.s.ZKDatabase@294] - Snapshot loaded in 24 ms, highest zxid is 0x30000004d, digest is 16399287643
+2026-12-02 18:46:31,247 [myid:3] - INFO  [main:o.a.z.s.q.QuorumPeer@2620] - Using 10000ms as the quorum cnxn socket timeout
+2026-12-02 18:46:31,256 [myid:3] - INFO  [main:o.a.z.s.q.QuorumCnxManager$Listener@921] - Election port bind maximum retries is 3
+2026-12-02 18:46:31,257 [myid:3] - INFO  [main:o.a.z.s.q.FastLeaderElection@90] - zookeeper.fastleader.minNotificationInterval = 200 ms
+2026-12-02 18:46:31,258 [myid:3] - INFO  [main:o.a.z.s.q.FastLeaderElection@92] - zookeeper.fastleader.maxNotificationInterval = 60000 ms
+2026-12-02 18:46:31,261 [myid:] - INFO  [ListenerHandler-localhost/127.0.0.1:3890:o.a.z.s.q.QuorumCnxManager$Listener$ListenerHandler@1068] - 3 is accepting connections now, my election bind port: localhost/127.0.0.1:3890
+2026-12-02 18:46:31,367 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@1470] - LOOKING
+2026-12-02 18:46:31,368 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.FastLeaderElection@947] - New election. My id = 3, proposed zxid=0x30000004d
+2026-12-02 18:46:31,374 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:LOOKING; n.sid:3, n.state:LOOKING, n.leader:3, n.round:0x1, n.peerEpoch:0x3, n.zxid:0x30000004d, message format version:0x2, n.config version:0x0
+2026-12-02 18:46:31,379 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:LOOKING; n.sid:2, n.state:LOOKING, n.leader:2, n.round:0x4, n.peerEpoch:0x3, n.zxid:0x30000004d, message format version:0x2, n.config version:0x0
+2026-12-02 18:46:31,379 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:LOOKING; n.sid:1, n.state:LOOKING, n.leader:2, n.round:0x4, n.peerEpoch:0x3, n.zxid:0x30000004d, message format version:0x2, n.config version:0x0
+2026-12-02 18:46:31,380 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:LOOKING; n.sid:2, n.state:LEADING, n.leader:2, n.round:0x4, n.peerEpoch:0x4, n.zxid:0x30000004d, message format version:0x2, n.config version:0x0
+2026-12-02 18:46:31,380 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:LOOKING; n.sid:1, n.state:FOLLOWING, n.leader:2, n.round:0x4, n.peerEpoch:0x4, n.zxid:0x30000004d, message format version:0x2, n.config version:0x0
+2026-12-02 18:46:31,380 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.FastLeaderElection@1206] - Oracle indicates not to follow
+2026-12-02 18:46:31,381 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:LOOKING; n.sid:3, n.state:LOOKING, n.leader:3, n.round:0x4, n.peerEpoch:0x3, n.zxid:0x30000004d, message format version:0x2, n.config version:0x0
+2026-12-02 18:46:31,381 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@906] - Peer state changed: following
+2026-12-02 18:46:31,381 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@1553] - FOLLOWING
+2026-12-02 18:46:31,382 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:FOLLOWING; n.sid:1, n.state:FOLLOWING, n.leader:2, n.round:0x4, n.peerEpoch:0x4, n.zxid:0x30000004d, message format version:0x2, n.config version:0x0
+2026-12-02 18:46:31,382 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:FOLLOWING; n.sid:2, n.state:LEADING, n.leader:2, n.round:0x4, n.peerEpoch:0x4, n.zxid:0x30000004d, message format version:0x2, n.config version:0x0
+2026-12-02 18:46:31,382 [myid:] - INFO  [WorkerReceiver[myid=3]:o.a.z.s.q.FastLeaderElection$Messenger$WorkerReceiver@391] - Notification: my state:FOLLOWING; n.sid:3, n.state:FOLLOWING, n.leader:3, n.round:0xffffffffffffffff, n.peerEpoch:0x3, n.zxid:0x30000004d, message format version:0x2, n.config version:0x0
+2026-12-02 18:46:31,385 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@134] - leaderConnectDelayDuringRetryMs: 100
+2026-12-02 18:46:31,385 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@135] - TCP NoDelay set to: true
+2026-12-02 18:46:31,385 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@136] - zookeeper.learner.asyncSending = false
+2026-12-02 18:46:31,385 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@137] - zookeeper.learner.closeSocketAsync = false
+2026-12-02 18:46:31,387 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.BlueThrottle@141] - Weighed connection throttling is disabled
+2026-12-02 18:46:31,387 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.AuthenticationHelper@66] - zookeeper.enforce.auth.enabled = false
+2026-12-02 18:46:31,387 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.AuthenticationHelper@67] - zookeeper.enforce.auth.schemes = []
+2026-12-02 18:46:31,388 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@1416] - minSessionTimeout set to 4000 ms
+2026-12-02 18:46:31,388 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@1425] - maxSessionTimeout set to 40000 ms
+2026-12-02 18:46:31,389 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ResponseCache@50] - getData response cache size is initialized with value 400.
+2026-12-02 18:46:31,389 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ResponseCache@50] - getChildren response cache size is initialized with value 400.
+2026-12-02 18:46:31,389 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.u.RequestPathMetricsCollector@109] - zookeeper.pathStats.slotCapacity = 60
+2026-12-02 18:46:31,389 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.u.RequestPathMetricsCollector@110] - zookeeper.pathStats.slotDuration = 15
+2026-12-02 18:46:31,389 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.u.RequestPathMetricsCollector@111] - zookeeper.pathStats.maxDepth = 6
+2026-12-02 18:46:31,390 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.u.RequestPathMetricsCollector@112] - zookeeper.pathStats.initialDelay = 5
+2026-12-02 18:46:31,390 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.u.RequestPathMetricsCollector@113] - zookeeper.pathStats.delay = 5
+2026-12-02 18:46:31,390 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.u.RequestPathMetricsCollector@114] - zookeeper.pathStats.enabled = false
+2026-12-02 18:46:31,391 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@1667] - The max bytes for all large requests are set to 104857600
+2026-12-02 18:46:31,392 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@1681] - The large request threshold is set to -1
+2026-12-02 18:46:31,392 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@1636] - multiRead limits: maxOps=1000, maxResponseBytes=67108864
+2026-12-02 18:46:31,392 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.ZooKeeperServer@408] - Created server with tickTime 2000 ms minSessionTimeout 4000 ms maxSessionTimeout 40000 ms clientPortListenBacklog -1 dataLogdir D:\Hala\DS\Distributed-Systems-ZooKeeper\cluster\data\zk3\version-2 snapdir D:\Hala\DS\Distributed-Systems-ZooKeeper\cluster\data\zk3\version-2
+2026-12-02 18:46:31,393 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Follower@76] - FOLLOWING - LEADER ELECTION TOOK - 24 MS
+2026-12-02 18:46:31,394 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@920] - Peer state changed: following - discovery
+2026-12-02 18:46:31,397 [myid:] - INFO  [LeaderConnector-localhost/127.0.0.1:2889:o.a.z.s.q.Learner$LeaderConnector@384] - Successfully connected to leader, using address: localhost/127.0.0.1:2889
+2026-12-02 18:46:31,406 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@920] - Peer state changed: following - synchronization
+2026-12-02 18:46:31,407 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@587] - Getting a diff from the leader 0x400000015
+2026-12-02 18:46:31,407 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@925] - Peer state changed: following - synchronization - diff
+2026-12-02 18:46:31,409 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@544] - DIFF sync got first proposal 0x400000001
+2026-12-02 18:46:31,410 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@748] - Learner received NEWLEADER message
+2026-12-02 18:46:31,410 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@1914] - Dynamic reconfig is disabled, we don't store the last seen config.
+2026-12-02 18:46:31,410 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.p.FileTxnLog@290] - Creating new log file: log.400000001
+2026-12-02 18:46:31,413 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.LearnerSessionTracker@116] - Committing global session 0x10000ee6ae20000
+2026-12-02 18:46:31,414 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@805] - It took 4ms to persist and commit txns in packetsCommitted. 0 outstanding txns left in packetsNotLogged
+2026-12-02 18:46:31,416 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@814] - Set the current epoch to 4
+2026-12-02 18:46:31,416 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@925] - Peer state changed: following - synchronization
+2026-12-02 18:46:31,416 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@820] - Sent NEWLEADER ack to leader with zxid 400000000
+2026-12-02 18:46:31,417 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@732] - Learner received UPTODATE message
+2026-12-02 18:46:31,420 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.CommitProcessor@490] - Configuring CommitProcessor with readBatchSize -1 commitBatchSize 1
+2026-12-02 18:46:31,420 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.CommitProcessor@451] - Configuring CommitProcessor with 12 worker threads.
+2026-12-02 18:46:31,421 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.FollowerRequestProcessor@59] - Initialized FollowerRequestProcessor with zookeeper.follower.skipLearnerRequestToNextProcessor as false
+2026-12-02 18:46:31,422 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.RequestThrottler@75] - zookeeper.request_throttler.shutdownTimeout = 10000 ms
+2026-12-02 18:46:31,430 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@843] - 0 txns have been logged asynchronously
+2026-12-02 18:46:31,431 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Learner@848] - 0 txns have been committed
+2026-12-02 18:46:31,431 [myid:] - INFO  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.QuorumPeer@920] - Peer state changed: following - broadcast
+2026-12-02 18:46:31,448 [myid:] - WARN  [QuorumPeer[myid=3](plain=[0:0:0:0:0:0:0:0]:2183)(secure=disabled):o.a.z.s.q.Follower@167] - Got zxid 0x400000016 expected 0x1
+2026-12-02 18:46:37,888 [myid:] - INFO  [NIOWorkerThread-1:o.a.z.s.c.FourLetterCommands@223] - The list of known four letter word commands is : [{1936881266=srvr, 1937006964=stat, 2003003491=wchc, 1685417328=dump, 1668445044=crst, 1936880500=srst, 1701738089=envi, 1668247142=conf, -720899=telnet close, 1751217000=hash, 2003003507=wchs, 2003003504=wchp, 1684632179=dirs, 1668247155=cons, 1835955314=mntr, 1769173615=isro, 1920298859=ruok, 1735683435=gtmk, 1937010027=stmk}]
+2026-12-02 18:46:37,888 [myid:] - INFO  [NIOWorkerThread-1:o.a.z.s.c.FourLetterCommands@224] - The list of enabled four letter word commands is : [[stat, ruok, conf, mntr, srvr]]
+2026-12-02 18:46:37,888 [myid:] - INFO  [NIOWorkerThread-1:o.a.z.s.NIOServerCnxn@532] - Processing srvr command from /127.0.0.1:60370
+2026-12-02 18:46:38,704 [myid:] - INFO  [CommitProcessor:3:o.a.z.s.q.LearnerSessionTracker@116] - Committing global session 0x20000ee6ae60000

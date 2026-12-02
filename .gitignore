@@ -1,0 +1,13 @@
+# downloaded binaries (see README: Setup)
+downloads/
+zookeeper/
+service/procrun/
+# runtime data
+cluster/data/*/version-2/
+cluster/data/*/zookeeper_server.pid
+cluster/logs/
+target/
+.idea/
+*.iml
+Report.docx
+~$*.docx
